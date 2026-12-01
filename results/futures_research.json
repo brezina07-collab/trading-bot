@@ -1,0 +1,345 @@
+[
+ {
+  "rodina": "Koupit a držet",
+  "nastaveni": "—",
+  "trenink": {
+   "zisk_pct": 285.7,
+   "rocne_pct": 42.2,
+   "max_propad_pct": -77.7,
+   "sharpe": 0.87,
+   "obchodu": 1,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": 20.7,
+   "rocne_pct": 6.7,
+   "max_propad_pct": -56.6,
+   "sharpe": 0.34,
+   "obchodu": 1,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "Denní trend (SMA) – jen long",
+  "nastaveni": {
+   "fast": 10,
+   "slow": 100,
+   "short": 0
+  },
+  "zkouseno": 9,
+  "trenink": {
+   "zisk_pct": 536.7,
+   "rocne_pct": 62.1,
+   "max_propad_pct": -45.0,
+   "sharpe": 1.26,
+   "obchodu": 15,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": 20.6,
+   "rocne_pct": 6.6,
+   "max_propad_pct": -42.4,
+   "sharpe": 0.32,
+   "obchodu": 18,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "Denní trend (SMA) – long + short",
+  "nastaveni": {
+   "fast": 10,
+   "slow": 100,
+   "short": 1
+  },
+  "zkouseno": 9,
+  "trenink": {
+   "zisk_pct": 295.5,
+   "rocne_pct": 43.2,
+   "max_propad_pct": -68.1,
+   "sharpe": 0.84,
+   "obchodu": 16,
+   "short_podil_pct": 43.0
+  },
+  "test": {
+   "zisk_pct": -11.5,
+   "rocne_pct": -4.1,
+   "max_propad_pct": -57.6,
+   "sharpe": 0.12,
+   "obchodu": 18,
+   "short_podil_pct": 43.2
+  }
+ },
+ {
+  "rodina": "Trend + přísný short – long + short",
+  "nastaveni": {
+   "fast": 10,
+   "slow": 150,
+   "ma_long": 300
+  },
+  "zkouseno": 8,
+  "trenink": {
+   "zisk_pct": 473.1,
+   "rocne_pct": 57.7,
+   "max_propad_pct": -62.8,
+   "sharpe": 1.07,
+   "obchodu": 23,
+   "short_podil_pct": 29.2
+  },
+  "test": {
+   "zisk_pct": 13.8,
+   "rocne_pct": 4.5,
+   "max_propad_pct": -51.5,
+   "sharpe": 0.28,
+   "obchodu": 24,
+   "short_podil_pct": 26.8
+  }
+ },
+ {
+  "rodina": "Průraz kanálu 4h (Donchian) – jen long",
+  "nastaveni": {
+   "n": 120,
+   "short": 0
+  },
+  "zkouseno": 3,
+  "trenink": {
+   "zisk_pct": 1101.1,
+   "rocne_pct": 91.3,
+   "max_propad_pct": -48.6,
+   "sharpe": 1.62,
+   "obchodu": 21,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": 3.4,
+   "rocne_pct": 1.2,
+   "max_propad_pct": -49.7,
+   "sharpe": 0.16,
+   "obchodu": 32,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "Průraz kanálu 4h (Donchian) – long + short",
+  "nastaveni": {
+   "n": 120,
+   "short": 1
+  },
+  "zkouseno": 3,
+  "trenink": {
+   "zisk_pct": 1488.4,
+   "rocne_pct": 105.7,
+   "max_propad_pct": -58.8,
+   "sharpe": 1.35,
+   "obchodu": 22,
+   "short_podil_pct": 41.9
+  },
+  "test": {
+   "zisk_pct": -34.6,
+   "rocne_pct": -13.6,
+   "max_propad_pct": -79.1,
+   "sharpe": -0.11,
+   "obchodu": 32,
+   "short_podil_pct": 41.5
+  }
+ },
+ {
+  "rodina": "Průraz kanálu 1h (Donchian) – jen long",
+  "nastaveni": {
+   "n": 72,
+   "short": 0
+  },
+  "zkouseno": 3,
+  "trenink": {
+   "zisk_pct": 333.6,
+   "rocne_pct": 46.6,
+   "max_propad_pct": -60.1,
+   "sharpe": 1.05,
+   "obchodu": 196,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": 36.7,
+   "rocne_pct": 11.3,
+   "max_propad_pct": -46.0,
+   "sharpe": 0.46,
+   "obchodu": 166,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "Průraz kanálu 1h (Donchian) – long + short",
+  "nastaveni": {
+   "n": 72,
+   "short": 1
+  },
+  "zkouseno": 3,
+  "trenink": {
+   "zisk_pct": 71.5,
+   "rocne_pct": 15.1,
+   "max_propad_pct": -82.2,
+   "sharpe": 0.54,
+   "obchodu": 197,
+   "short_podil_pct": 43.5
+  },
+  "test": {
+   "zisk_pct": 8.5,
+   "rocne_pct": 2.8,
+   "max_propad_pct": -63.1,
+   "sharpe": 0.29,
+   "obchodu": 167,
+   "short_podil_pct": 47.8
+  }
+ },
+ {
+  "rodina": "EMA křížení 1h – jen long",
+  "nastaveni": {
+   "fast": 12,
+   "slow": 100,
+   "short": 0
+  },
+  "zkouseno": 6,
+  "trenink": {
+   "zisk_pct": 263.9,
+   "rocne_pct": 40.1,
+   "max_propad_pct": -62.4,
+   "sharpe": 0.96,
+   "obchodu": 527,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": -9.6,
+   "rocne_pct": -3.4,
+   "max_propad_pct": -58.8,
+   "sharpe": 0.03,
+   "obchodu": 446,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "EMA křížení 1h – long + short",
+  "nastaveni": {
+   "fast": 12,
+   "slow": 100,
+   "short": 1
+  },
+  "zkouseno": 6,
+  "trenink": {
+   "zisk_pct": 17.5,
+   "rocne_pct": 4.3,
+   "max_propad_pct": -80.2,
+   "sharpe": 0.39,
+   "obchodu": 528,
+   "short_podil_pct": 47.3
+  },
+  "test": {
+   "zisk_pct": -52.8,
+   "rocne_pct": -22.7,
+   "max_propad_pct": -76.6,
+   "sharpe": -0.31,
+   "obchodu": 447,
+   "short_podil_pct": 49.0
+  }
+ },
+ {
+  "rodina": "EMA křížení 15 min – jen long",
+  "nastaveni": {
+   "fast": 24,
+   "slow": 192,
+   "short": 0
+  },
+  "zkouseno": 4,
+  "trenink": {
+   "zisk_pct": 158.4,
+   "rocne_pct": 28.1,
+   "max_propad_pct": -72.1,
+   "sharpe": 0.76,
+   "obchodu": 1181,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": -33.3,
+   "rocne_pct": -13.0,
+   "max_propad_pct": -63.3,
+   "sharpe": -0.27,
+   "obchodu": 848,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "EMA křížení 15 min – long + short",
+  "nastaveni": {
+   "fast": 24,
+   "slow": 192,
+   "short": 1
+  },
+  "zkouseno": 4,
+  "trenink": {
+   "zisk_pct": -47.3,
+   "rocne_pct": -15.4,
+   "max_propad_pct": -84.2,
+   "sharpe": 0.12,
+   "obchodu": 1182,
+   "short_podil_pct": 46.9
+  },
+  "test": {
+   "zisk_pct": -74.3,
+   "rocne_pct": -37.3,
+   "max_propad_pct": -83.1,
+   "sharpe": -0.71,
+   "obchodu": 848,
+   "short_podil_pct": 48.3
+  }
+ },
+ {
+  "rodina": "Scalping RSI 15 min (návrat k průměru) – jen long",
+  "nastaveni": {
+   "n": 14,
+   "lo": 25,
+   "hi": 75,
+   "short": 0
+  },
+  "zkouseno": 4,
+  "trenink": {
+   "zisk_pct": -36.4,
+   "rocne_pct": -11.1,
+   "max_propad_pct": -51.1,
+   "sharpe": -0.41,
+   "obchodu": 936,
+   "short_podil_pct": 0.0
+  },
+  "test": {
+   "zisk_pct": -44.1,
+   "rocne_pct": -18.1,
+   "max_propad_pct": -51.7,
+   "sharpe": -1.34,
+   "obchodu": 742,
+   "short_podil_pct": 0.0
+  }
+ },
+ {
+  "rodina": "Scalping RSI 15 min (návrat k průměru) – long + short",
+  "nastaveni": {
+   "n": 14,
+   "lo": 25,
+   "hi": 75,
+   "short": 1
+  },
+  "zkouseno": 4,
+  "trenink": {
+   "zisk_pct": -92.8,
+   "rocne_pct": -49.7,
+   "max_propad_pct": -93.1,
+   "sharpe": -1.93,
+   "obchodu": 1963,
+   "short_podil_pct": 8.0
+  },
+  "test": {
+   "zisk_pct": -76.7,
+   "rocne_pct": -39.4,
+   "max_propad_pct": -78.4,
+   "sharpe": -2.31,
+   "obchodu": 1482,
+   "short_podil_pct": 6.8
+  }
+ }
+]
