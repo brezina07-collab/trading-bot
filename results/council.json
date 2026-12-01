@@ -1,48 +1,48 @@
 {
- "created_utc": "2026-12-01T10:55:54Z",
- "souhrn": "BTC uzavřel listopad 2026 nejhorším měsícem od června 2022 (zhruba −24 %) a osmou ztrátovou týdenní svíčkou v řadě; obchoduje se kolem 58–61 tisíc $. Americké spotové BTC ETF měly v listopadu rekordní odliv 5,78 mld. $. Důvěru dál oslabil propad projektu WLFI a krátké odpojení jeho stablecoinu USD1. Nálada trhu je v extrémním strachu (Fear & Greed kolem 12–19).",
+ "created_utc": "2026-12-01T23:46:45Z",
+ "souhrn": "BTC po listopadovém propadu zhruba o 22 % (z ~77,9 tis. na ~60,4 tis. $) stagnuje kolem 60 tisíc $; americké spotové BTC ETF měly v listopadu rekordní čistý odliv asi 6,2 mld. $. Trhy téměř jistě (CME FedWatch ~99,6 %) počítají se zvýšením sazeb Fedu na zasedání 8.–9. prosince, výnos 10letých dluhopisů USA se blíží 5 % a dolar je poblíž 20měsíčních maxim. V pátek 4. 12. vychází zpráva o zaměstnanosti, 10. 12. inflace CPI. Americký zákon CLARITY o struktuře kryptotrhu stojí, SEC a CFTC postupují jen přes vlastní návrhy pravidel. Bitfinex varuje před možným prosincovým poklesem do pásma 47–56 tis. $.",
  "zdroje": [
   {
-   "titulek": "Bloomberg: Bitcoin Sheds $350 Billion in Worst Month Since 2022",
-   "url": "https://bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout"
+   "titulek": "The Block: Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows (1. 12. 2026)",
+   "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
   },
   {
-   "titulek": "CoinDesk: Bitcoin on course to close worst month since June 2022",
-   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+   "titulek": "Bitcoin.com: Bitcoin's Brutal November Sets Stage for a Painful December, Bitfinex Warns (1. 12. 2026)",
+   "url": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
   },
   {
-   "titulek": "KuCoin: Crypto Daily Market Report – November 30, 2026",
-   "url": "https://kucoin.com/news/articles/crypto-daily-market-report-november-30-2026"
+   "titulek": "Tickmill: Daily Market Outlook, December 1, 2026",
+   "url": "https://www.tickmill.com/blog/daily-market-outlook-december-1-2026"
   },
   {
-   "titulek": "The Crypto Desk — Monday, 30 November 2026",
-   "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-monday-30-november"
+   "titulek": "crypto.news: What the SEC and CFTC can do while the CLARITY Act stalls (30. 11. 2026)",
+   "url": "https://crypto.news/what-the-sec-and-cftc-can-do-while-the-clarity-act-stalls/"
   }
  ],
  "votes": [
   {
    "agent": "Trendový obchodník",
    "signal": "SELL",
-   "jistota": 0.8,
-   "duvod": "Osm ztrátových týdnů v řadě a cena hluboko pod 200denním průměrem. Proti takovému trendu se nenakupuje."
+   "jistota": 0.75,
+   "duvod": "Cena spadla za listopad o ~22 % a denní trend zůstává dolů, odraz k 60 tisícům $ trend nemění. Pod 200denním průměrem se nedrží, čekám na obrat trendu."
   },
   {
    "agent": "Makro investor",
    "signal": "SELL",
-   "jistota": 0.5,
-   "duvod": "Zprávy zmiňují utažené finanční podmínky a rekordní odliv z ETF, tedy chybějící likviditu. Bez obratu u Fedu nevidím asymetrickou příležitost."
+   "jistota": 0.7,
+   "duvod": "Trh téměř jistě čeká zvýšení sazeb Fedu 9. 12., výnos 10letých dluhopisů je u 5 % a dolar u 20měsíčních maxim – likvidita se utahuje. Asymetrie pro riziková aktiva teď chybí."
   },
   {
    "agent": "Hodnotový skeptik",
    "signal": "HOLD",
    "jistota": 0.4,
-   "duvod": "Extrémní strach bývá dlouhodobě lepší chvíle k nákupu než euforie, ale chybí jakékoli známky obratu. Nejdřív nepřijít o peníze."
+   "duvod": "Strach na trhu je velký, což bývá lepší chvíle než euforie, ale analytici (Bitfinex) připouštějí pokles až k 47 tisícům $. Nejdřív nepřijít o peníze, s nákupem počkat."
   },
   {
    "agent": "Analytik zpráv a politiky",
    "signal": "SELL",
    "jistota": 0.6,
-   "duvod": "Rekordní listopadový odliv z BTC ETF (5,78 mld. $) a propad WLFI s odpojením USD1 jsou negativní zprávy. Pozitivní katalyzátor na obzoru nevidím."
+   "duvod": "Rekordní listopadový odliv z BTC ETF (~6,2 mld. $), pokles nabídky stablecoinů o víc než 20 mld. $ a zaseknutý zákon CLARITY jsou negativní. Nejbližší katalyzátory (zaměstnanost 4. 12., Fed 9. 12.) spíš hrozí dalším tlakem."
   }
  ]
 }
