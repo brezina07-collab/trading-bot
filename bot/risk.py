@@ -10,6 +10,10 @@ class RiskRules:
     min_rebalance_pct: float = 0.05  # změny menší než 5 % účtu neřeší (šetří poplatky)
     veto_below: float = -0.4         # rada je silně proti -> 0 % v BTC
     half_below: float = 0.2          # rada je nejistá -> jen polovina pozice
+    # Pojistka na burze: prodej, když cena během hodiny spadne o X % pod cenu z poslední kontroly.
+    # None = vypnuto. V testu 2021–2026 pojistka výsledek ZHORŠILA (prodávala na dně krátkých propadů,
+    # které se hned vrátily), proto je ve výchozím stavu vypnutá. Zapnutí: např. 0.08 (= 8 %).
+    broker_stop_pct: float | None = None
 
 
 def target_exposure(trend_on: bool, council: float, equity: float, peak_equity: float,

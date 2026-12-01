@@ -37,6 +37,12 @@ class LocalPaperBroker:
         self._save()
         return f"lokálně koupeno za {usd:,.2f} $"
 
+    def protect(self, qty, stop_price):
+        return f"pojistka (jen simulace) na {stop_price:,.0f} $"
+
+    def cancel_protection(self):
+        pass
+
     def sell_qty(self, qty, price):
         qty = min(qty, self.s["btc"])
         fill = price * (1 - config.SLIPPAGE)
@@ -74,7 +80,26 @@ class AlpacaPaperBroker:
                                                    side=OrderSide.BUY, time_in_force=TimeInForce.GTC))
         return f"Alpaca DEMO nákup za {usd:,.2f} $ (objednávka {o.id})"
 
+    def protect(self, qty, stop_price):
+        """Pojistka na burze: stop příkaz, který burza provede hned, jak cena klesne na stop_price (hlídá ho 24/7)."""
+        from alpaca.trading.requests import StopLimitOrderRequest
+        from alpaca.trading.enums import OrderSide, TimeInForce
+        self.cancel_protection()
+        o = self.c.submit_order(StopLimitOrderRequest(symbol=SYMBOL, qty=round(qty, 8), side=OrderSide.SELL,
+                                                      time_in_force=TimeInForce.GTC, stop_price=round(stop_price, 2),
+                                                      limit_price=round(stop_price * 0.99, 2)))
+        return f"pojistka nastavena na {stop_price:,.0f} $ (objednávka {o.id})"
+
+    def cancel_protection(self):
+        """Zruší všechny otevřené prodejní pojistky (před vlastním prodejem nebo posunutím pojistky)."""
+        from alpaca.trading.requests import GetOrdersRequest
+        from alpaca.trading.enums import QueryOrderStatus
+        for o in self.c.get_orders(GetOrdersRequest(status=QueryOrderStatus.OPEN, symbols=[SYMBOL])):
+            if str(o.side).lower().endswith("sell"):
+                self.c.cancel_order_by_id(o.id)
+
     def sell_qty(self, qty, price=None):
+        self.cancel_protection()
         from alpaca.trading.requests import MarketOrderRequest
         from alpaca.trading.enums import OrderSide, TimeInForce
         o = self.c.submit_order(MarketOrderRequest(symbol=SYMBOL, qty=round(qty, 8),

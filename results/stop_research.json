@@ -1,0 +1,650 @@
+[
+ {
+  "metoda": "denní trend",
+  "pojistka": "žádná",
+  "trenink": {
+   "zisk_pct": 24.5,
+   "max_propad_pct": -44.9,
+   "sharpe": 0.41,
+   "nakupu": 7,
+   "zasahu_pojistky": 0
+  },
+  "test": {
+   "zisk_pct": 32.5,
+   "max_propad_pct": -43.0,
+   "sharpe": 0.42,
+   "nakupu": 9,
+   "zasahu_pojistky": 0
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "žádná",
+  "trenink": {
+   "zisk_pct": 24.0,
+   "max_propad_pct": -47.7,
+   "sharpe": 0.41,
+   "nakupu": 29,
+   "zasahu_pojistky": 0
+  },
+  "test": {
+   "zisk_pct": 15.8,
+   "max_propad_pct": -36.9,
+   "sharpe": 0.32,
+   "nakupu": 38,
+   "zasahu_pojistky": 0
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "pevná 5 %",
+  "trenink": {
+   "zisk_pct": 12.1,
+   "max_propad_pct": -62.0,
+   "sharpe": 0.34,
+   "nakupu": 33,
+   "zasahu_pojistky": 17
+  },
+  "test": {
+   "zisk_pct": 2.1,
+   "max_propad_pct": -36.8,
+   "sharpe": 0.17,
+   "nakupu": 44,
+   "zasahu_pojistky": 17
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "pevná 8 %",
+  "trenink": {
+   "zisk_pct": -11.2,
+   "max_propad_pct": -63.1,
+   "sharpe": 0.14,
+   "nakupu": 31,
+   "zasahu_pojistky": 7
+  },
+  "test": {
+   "zisk_pct": -7.9,
+   "max_propad_pct": -36.7,
+   "sharpe": 0.07,
+   "nakupu": 41,
+   "zasahu_pojistky": 4
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "pevná 10 %",
+  "trenink": {
+   "zisk_pct": -20.0,
+   "max_propad_pct": -64.1,
+   "sharpe": 0.06,
+   "nakupu": 31,
+   "zasahu_pojistky": 4
+  },
+  "test": {
+   "zisk_pct": -14.1,
+   "max_propad_pct": -36.9,
+   "sharpe": -0.0,
+   "nakupu": 41,
+   "zasahu_pojistky": 3
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "posuvná 10 %",
+  "trenink": {
+   "zisk_pct": -13.4,
+   "max_propad_pct": -40.2,
+   "sharpe": 0.05,
+   "nakupu": 36,
+   "zasahu_pojistky": 18
+  },
+  "test": {
+   "zisk_pct": -37.4,
+   "max_propad_pct": -47.8,
+   "sharpe": -0.36,
+   "nakupu": 44,
+   "zasahu_pojistky": 11
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "pevná 15 %",
+  "trenink": {
+   "zisk_pct": -31.0,
+   "max_propad_pct": -66.1,
+   "sharpe": -0.03,
+   "nakupu": 31,
+   "zasahu_pojistky": 2
+  },
+  "test": {
+   "zisk_pct": -14.4,
+   "max_propad_pct": -36.9,
+   "sharpe": 0.01,
+   "nakupu": 40,
+   "zasahu_pojistky": 2
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "posuvná 8 %",
+  "trenink": {
+   "zisk_pct": -20.7,
+   "max_propad_pct": -41.2,
+   "sharpe": -0.08,
+   "nakupu": 41,
+   "zasahu_pojistky": 34
+  },
+  "test": {
+   "zisk_pct": -17.6,
+   "max_propad_pct": -36.1,
+   "sharpe": -0.08,
+   "nakupu": 44,
+   "zasahu_pojistky": 20
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "posuvná 15 %",
+  "trenink": {
+   "zisk_pct": -39.1,
+   "max_propad_pct": -54.7,
+   "sharpe": -0.22,
+   "nakupu": 34,
+   "zasahu_pojistky": 9
+  },
+  "test": {
+   "zisk_pct": -26.2,
+   "max_propad_pct": -39.9,
+   "sharpe": -0.16,
+   "nakupu": 41,
+   "zasahu_pojistky": 3
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "pevná 10 %",
+  "trenink": {
+   "zisk_pct": -54.4,
+   "max_propad_pct": -77.8,
+   "sharpe": -0.29,
+   "nakupu": 20,
+   "zasahu_pojistky": 13
+  },
+  "test": {
+   "zisk_pct": -19.0,
+   "max_propad_pct": -47.1,
+   "sharpe": -0.03,
+   "nakupu": 17,
+   "zasahu_pojistky": 8
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "pevná 15 %",
+  "trenink": {
+   "zisk_pct": -57.6,
+   "max_propad_pct": -79.8,
+   "sharpe": -0.3,
+   "nakupu": 15,
+   "zasahu_pojistky": 8
+  },
+  "test": {
+   "zisk_pct": -43.4,
+   "max_propad_pct": -56.7,
+   "sharpe": -0.27,
+   "nakupu": 17,
+   "zasahu_pojistky": 8
+  }
+ },
+ {
+  "metoda": "průraz 168h",
+  "pojistka": "posuvná 5 %",
+  "trenink": {
+   "zisk_pct": -29.0,
+   "max_propad_pct": -42.4,
+   "sharpe": -0.35,
+   "nakupu": 58,
+   "zasahu_pojistky": 56
+  },
+  "test": {
+   "zisk_pct": -35.0,
+   "max_propad_pct": -40.3,
+   "sharpe": -0.42,
+   "nakupu": 60,
+   "zasahu_pojistky": 53
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "žádná",
+  "trenink": {
+   "zisk_pct": -47.5,
+   "max_propad_pct": -69.0,
+   "sharpe": -0.37,
+   "nakupu": 72,
+   "zasahu_pojistky": 0
+  },
+  "test": {
+   "zisk_pct": 0.4,
+   "max_propad_pct": -53.6,
+   "sharpe": 0.15,
+   "nakupu": 82,
+   "zasahu_pojistky": 0
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "posuvná 10 %",
+  "trenink": {
+   "zisk_pct": -56.0,
+   "max_propad_pct": -72.1,
+   "sharpe": -0.53,
+   "nakupu": 75,
+   "zasahu_pojistky": 9
+  },
+  "test": {
+   "zisk_pct": -42.8,
+   "max_propad_pct": -54.9,
+   "sharpe": -0.42,
+   "nakupu": 87,
+   "zasahu_pojistky": 8
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "posuvná 15 %",
+  "trenink": {
+   "zisk_pct": -63.4,
+   "max_propad_pct": -72.5,
+   "sharpe": -0.64,
+   "nakupu": 74,
+   "zasahu_pojistky": 4
+  },
+  "test": {
+   "zisk_pct": -35.3,
+   "max_propad_pct": -53.6,
+   "sharpe": -0.27,
+   "nakupu": 85,
+   "zasahu_pojistky": 3
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "pevná 8 %",
+  "trenink": {
+   "zisk_pct": -78.2,
+   "max_propad_pct": -88.2,
+   "sharpe": -0.7,
+   "nakupu": 28,
+   "zasahu_pojistky": 21
+  },
+  "test": {
+   "zisk_pct": -18.8,
+   "max_propad_pct": -47.3,
+   "sharpe": -0.04,
+   "nakupu": 21,
+   "zasahu_pojistky": 12
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "pevná 15 %",
+  "trenink": {
+   "zisk_pct": -75.5,
+   "max_propad_pct": -82.6,
+   "sharpe": -0.77,
+   "nakupu": 74,
+   "zasahu_pojistky": 3
+  },
+  "test": {
+   "zisk_pct": -28.8,
+   "max_propad_pct": -53.6,
+   "sharpe": -0.15,
+   "nakupu": 84,
+   "zasahu_pojistky": 2
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "pevná 10 %",
+  "trenink": {
+   "zisk_pct": -74.1,
+   "max_propad_pct": -82.6,
+   "sharpe": -0.78,
+   "nakupu": 75,
+   "zasahu_pojistky": 6
+  },
+  "test": {
+   "zisk_pct": -20.1,
+   "max_propad_pct": -53.6,
+   "sharpe": -0.06,
+   "nakupu": 84,
+   "zasahu_pojistky": 2
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "pevná 5 %",
+  "trenink": {
+   "zisk_pct": -81.2,
+   "max_propad_pct": -88.9,
+   "sharpe": -0.81,
+   "nakupu": 43,
+   "zasahu_pojistky": 36
+  },
+  "test": {
+   "zisk_pct": -21.6,
+   "max_propad_pct": -49.8,
+   "sharpe": -0.07,
+   "nakupu": 32,
+   "zasahu_pojistky": 23
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "pevná 5 %",
+  "trenink": {
+   "zisk_pct": -75.4,
+   "max_propad_pct": -81.8,
+   "sharpe": -0.91,
+   "nakupu": 84,
+   "zasahu_pojistky": 38
+  },
+  "test": {
+   "zisk_pct": -11.1,
+   "max_propad_pct": -53.0,
+   "sharpe": 0.03,
+   "nakupu": 86,
+   "zasahu_pojistky": 14
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "pevná 8 %",
+  "trenink": {
+   "zisk_pct": -78.7,
+   "max_propad_pct": -83.7,
+   "sharpe": -0.91,
+   "nakupu": 77,
+   "zasahu_pojistky": 13
+  },
+  "test": {
+   "zisk_pct": -22.7,
+   "max_propad_pct": -53.0,
+   "sharpe": -0.11,
+   "nakupu": 85,
+   "zasahu_pojistky": 6
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "posuvná 10 %",
+  "trenink": {
+   "zisk_pct": -79.6,
+   "max_propad_pct": -83.2,
+   "sharpe": -0.97,
+   "nakupu": 47,
+   "zasahu_pojistky": 40
+  },
+  "test": {
+   "zisk_pct": -36.3,
+   "max_propad_pct": -49.4,
+   "sharpe": -0.27,
+   "nakupu": 38,
+   "zasahu_pojistky": 30
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "posuvná 8 %",
+  "trenink": {
+   "zisk_pct": -80.4,
+   "max_propad_pct": -81.2,
+   "sharpe": -1.05,
+   "nakupu": 67,
+   "zasahu_pojistky": 60
+  },
+  "test": {
+   "zisk_pct": -42.3,
+   "max_propad_pct": -53.2,
+   "sharpe": -0.33,
+   "nakupu": 59,
+   "zasahu_pojistky": 50
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "posuvná 8 %",
+  "trenink": {
+   "zisk_pct": -75.1,
+   "max_propad_pct": -83.0,
+   "sharpe": -1.08,
+   "nakupu": 84,
+   "zasahu_pojistky": 32
+  },
+  "test": {
+   "zisk_pct": -29.8,
+   "max_propad_pct": -51.4,
+   "sharpe": -0.23,
+   "nakupu": 87,
+   "zasahu_pojistky": 14
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "posuvná 15 %",
+  "trenink": {
+   "zisk_pct": -90.7,
+   "max_propad_pct": -92.8,
+   "sharpe": -1.2,
+   "nakupu": 34,
+   "zasahu_pojistky": 27
+  },
+  "test": {
+   "zisk_pct": -40.2,
+   "max_propad_pct": -51.9,
+   "sharpe": -0.29,
+   "nakupu": 24,
+   "zasahu_pojistky": 15
+  }
+ },
+ {
+  "metoda": "denní trend",
+  "pojistka": "posuvná 5 %",
+  "trenink": {
+   "zisk_pct": -83.3,
+   "max_propad_pct": -83.8,
+   "sharpe": -1.29,
+   "nakupu": 133,
+   "zasahu_pojistky": 126
+  },
+  "test": {
+   "zisk_pct": -72.8,
+   "max_propad_pct": -75.0,
+   "sharpe": -0.97,
+   "nakupu": 127,
+   "zasahu_pojistky": 118
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "žádná",
+  "trenink": {
+   "zisk_pct": -82.8,
+   "max_propad_pct": -87.4,
+   "sharpe": -1.33,
+   "nakupu": 204,
+   "zasahu_pojistky": 0
+  },
+  "test": {
+   "zisk_pct": -74.3,
+   "max_propad_pct": -82.3,
+   "sharpe": -1.21,
+   "nakupu": 233,
+   "zasahu_pojistky": 0
+  }
+ },
+ {
+  "metoda": "průraz 72h",
+  "pojistka": "posuvná 5 %",
+  "trenink": {
+   "zisk_pct": -74.6,
+   "max_propad_pct": -76.6,
+   "sharpe": -1.36,
+   "nakupu": 103,
+   "zasahu_pojistky": 87
+  },
+  "test": {
+   "zisk_pct": -42.9,
+   "max_propad_pct": -50.3,
+   "sharpe": -0.49,
+   "nakupu": 99,
+   "zasahu_pojistky": 49
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "pevná 5 %",
+  "trenink": {
+   "zisk_pct": -88.2,
+   "max_propad_pct": -89.5,
+   "sharpe": -1.63,
+   "nakupu": 212,
+   "zasahu_pojistky": 27
+  },
+  "test": {
+   "zisk_pct": -79.4,
+   "max_propad_pct": -85.0,
+   "sharpe": -1.4,
+   "nakupu": 235,
+   "zasahu_pojistky": 6
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "posuvná 10 %",
+  "trenink": {
+   "zisk_pct": -90.5,
+   "max_propad_pct": -90.5,
+   "sharpe": -1.75,
+   "nakupu": 209,
+   "zasahu_pojistky": 8
+  },
+  "test": {
+   "zisk_pct": -81.3,
+   "max_propad_pct": -84.8,
+   "sharpe": -1.52,
+   "nakupu": 235,
+   "zasahu_pojistky": 4
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "pevná 8 %",
+  "trenink": {
+   "zisk_pct": -91.2,
+   "max_propad_pct": -91.4,
+   "sharpe": -1.77,
+   "nakupu": 209,
+   "zasahu_pojistky": 10
+  },
+  "test": {
+   "zisk_pct": -76.4,
+   "max_propad_pct": -82.3,
+   "sharpe": -1.27,
+   "nakupu": 233,
+   "zasahu_pojistky": 1
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "posuvná 8 %",
+  "trenink": {
+   "zisk_pct": -90.6,
+   "max_propad_pct": -91.1,
+   "sharpe": -1.78,
+   "nakupu": 211,
+   "zasahu_pojistky": 15
+  },
+  "test": {
+   "zisk_pct": -79.7,
+   "max_propad_pct": -83.8,
+   "sharpe": -1.46,
+   "nakupu": 235,
+   "zasahu_pojistky": 5
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "pevná 10 %",
+  "trenink": {
+   "zisk_pct": -92.7,
+   "max_propad_pct": -92.7,
+   "sharpe": -1.86,
+   "nakupu": 209,
+   "zasahu_pojistky": 8
+  },
+  "test": {
+   "zisk_pct": -76.9,
+   "max_propad_pct": -82.3,
+   "sharpe": -1.28,
+   "nakupu": 233,
+   "zasahu_pojistky": 1
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "posuvná 15 %",
+  "trenink": {
+   "zisk_pct": -93.6,
+   "max_propad_pct": -93.6,
+   "sharpe": -1.91,
+   "nakupu": 209,
+   "zasahu_pojistky": 7
+  },
+  "test": {
+   "zisk_pct": -80.7,
+   "max_propad_pct": -83.4,
+   "sharpe": -1.46,
+   "nakupu": 234,
+   "zasahu_pojistky": 2
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "pevná 15 %",
+  "trenink": {
+   "zisk_pct": -94.3,
+   "max_propad_pct": -94.3,
+   "sharpe": -1.93,
+   "nakupu": 209,
+   "zasahu_pojistky": 6
+  },
+  "test": {
+   "zisk_pct": -78.2,
+   "max_propad_pct": -82.3,
+   "sharpe": -1.3,
+   "nakupu": 233,
+   "zasahu_pojistky": 1
+  }
+ },
+ {
+  "metoda": "průraz 24h",
+  "pojistka": "posuvná 5 %",
+  "trenink": {
+   "zisk_pct": -91.8,
+   "max_propad_pct": -91.8,
+   "sharpe": -2.04,
+   "nakupu": 225,
+   "zasahu_pojistky": 73
+  },
+  "test": {
+   "zisk_pct": -88.4,
+   "max_propad_pct": -89.5,
+   "sharpe": -2.04,
+   "nakupu": 246,
+   "zasahu_pojistky": 35
+  }
+ }
+]

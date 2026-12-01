@@ -89,6 +89,12 @@ def write_status(s, market, action, why, equity, qty, price, council_votes):
         f"| Výsledek od spuštění ({s['start_time'][:10]}) | {pl:+,.2f} $ ({pl / s['start_equity'] * 100:+.2f} %) |",
         f"| Pojistka (kill-switch) | {'🛑 AKTIVNÍ – nenakupuje' if s['halted'] else 'v pořádku'} |",
         "",
+        "## Graf ceny a obchodů",
+        "![Cena BTC](charts/cena.png)",
+        "",
+        "## Vývoj účtu",
+        "![Účet](charts/ucet.png)",
+        "",
         "## AI rada (denní rešerše zpráv)",
     ]
     if council_votes:
@@ -106,6 +112,53 @@ def write_status(s, market, action, why, equity, qty, price, council_votes):
               "GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**. "
               "Zapnutí stejně přes **Enable workflow**."]
     open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+
+
+def make_charts(h: pd.DataFrame, start_equity: float):
+    """Obrázky do STATUS.md: cena BTC za 90 dní s trendem a obchody + vývoj účtu od spuštění."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import matplotlib.dates as mdates
+    os.makedirs("charts", exist_ok=True)
+    j = pd.read_csv(JOURNAL, parse_dates=["cas_utc"]) if os.path.exists(JOURNAL) else pd.DataFrame()
+    if len(j):
+        j["cas_utc"] = j["cas_utc"].dt.tz_localize(None) if j["cas_utc"].dt.tz is not None else j["cas_utc"]
+
+    # 1) cena + denní průměry + nákupy/prodeje
+    d = h["Close"].resample("1D").last().dropna()
+    last = h.loc[h.index >= h.index[-1] - pd.Timedelta(days=90), "Close"]
+    fig, ax = plt.subplots(figsize=(10, 4.2), dpi=110)
+    ax.plot(last.index, last.values, color="#1f2937", lw=1.2, label="Cena BTC (hodinově)")
+    for n, col in ((PARAMS.fast, "#2563eb"), (PARAMS.slow, "#f59e0b")):
+        m = d.rolling(n).mean()
+        m = m[m.index >= last.index[0]]
+        ax.plot(m.index, m.values, color=col, lw=1.6, label=f"Průměr {n} dní")
+    if len(j):
+        for act, mk, col in (("BUY", "^", "#16a34a"), ("SELL", "v", "#dc2626")):
+            t = j[(j["akce"] == act) & (j["cas_utc"] >= last.index[0])]
+            ax.scatter(t["cas_utc"], t["cena"], marker=mk, s=90, color=col, zorder=5, label="Nákup" if act == "BUY" else "Prodej")
+    ax.set_title("BTC za posledních 90 dní – bot nakupuje, když modrá čára vede nad oranžovou")
+    ax.legend(loc="upper left", fontsize=8)
+    ax.grid(alpha=0.25)
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m."))
+    fig.tight_layout()
+    fig.savefig("charts/cena.png")
+    plt.close(fig)
+
+    # 2) vývoj účtu
+    fig, ax = plt.subplots(figsize=(10, 3.2), dpi=110)
+    if len(j):
+        ax.plot(j["cas_utc"], j["ucet_usd"], color="#16a34a", lw=1.6, label="Hodnota účtu")
+    ax.axhline(start_equity, color="#6b7280", ls="--", lw=1, label="Start")
+    ax.set_title("Hodnota demo účtu od spuštění bota ($)")
+    ax.legend(loc="upper left", fontsize=8)
+    ax.grid(alpha=0.25)
+    ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m. %H:%M"))
+    fig.autofmt_xdate()
+    fig.tight_layout()
+    fig.savefig("charts/ucet.png")
+    plt.close(fig)
 
 
 def main():
@@ -160,6 +213,10 @@ def main():
     if not in_pos and action != "BUY":
         s["peak"] = None
 
+    protection = ""
+    if RULES.broker_stop_pct and broker.btc_qty() > 0 and action != "SELL":
+        protection = broker.protect(broker.btc_qty(), price * (1 - RULES.broker_stop_pct))
+
     equity_after = broker.equity(price)
     qty_after = broker.btc_qty()
     json.dump(s, open(STATE, "w", encoding="utf-8"), indent=1)
@@ -171,6 +228,8 @@ def main():
     print(f"  Skóre AI rady: {council:+.2f}")
     print(f"  Rozhodnutí: {action} – {why}")
     print(f"  Provedeno: {result}")
+    if protection:
+        print(f"  Pojistka na burze: {protection}")
     print(f"  Účet: {equity_after:,.2f} $ | pozice {qty_after:.6f} BTC ({a.broker})")
 
     new = not os.path.exists(JOURNAL)
@@ -180,6 +239,10 @@ def main():
             w.writerow(["cas_utc", "broker", "cena", "rezim", "rsi", "skore_rady", "akce", "duvod", "provedeno", "ucet_usd", "btc"])
         w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), a.broker, round(price, 2), int(row["regime"]),
                     round(float(row["rsi"]), 1), round(council, 3), action, why, result, round(equity_after, 2), round(qty_after, 6)])
+    try:
+        make_charts(h, s["start_equity"])
+    except Exception as e:                      # graf nesmí shodit obchodování
+        print(f"  Graf se nepodařilo vykreslit: {e}")
     write_status(s, {"regime": int(row["regime"])}, action, why, equity_after, qty_after, price, votes)
 
 

@@ -188,6 +188,26 @@ class TestEngine(unittest.TestCase):
         self.assertGreater(r1["nakupu"], 0)
 
 
+class TestProtection(unittest.TestCase):
+    def test_alpaca_protect_sends_stop_limit_and_cancels_old(self):
+        from alpaca.trading.client import TradingClient
+        old = mock.Mock(id="old-1", side="OrderSide.SELL")
+        with mock.patch.dict(os.environ, {"ALPACA_API_KEY": "k", "ALPACA_SECRET_KEY": "s"}), \
+             mock.patch.object(TradingClient, "get_account", return_value=mock.Mock(account_number="PA1")), \
+             mock.patch.object(TradingClient, "get_orders", return_value=[old]), \
+             mock.patch.object(TradingClient, "cancel_order_by_id") as cancel, \
+             mock.patch.object(TradingClient, "submit_order", return_value=mock.Mock(id="stop-1")) as sub:
+            msg = AlpacaPaperBroker().protect(0.01, 50000)
+            cancel.assert_called_once_with("old-1")
+            req = sub.call_args[0][0]
+            self.assertEqual(float(req.stop_price), 50000)
+            self.assertLess(float(req.limit_price), 50000)
+            self.assertIn("stop-1", msg)
+
+    def test_protection_off_by_default(self):
+        self.assertIsNone(risk.RiskRules().broker_stop_pct)
+
+
 class TestFullCycle(unittest.TestCase):
     def _run(self, h, votes, broker_path, d):
         import run_live
