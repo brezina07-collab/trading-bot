@@ -91,6 +91,32 @@ def _rule_based(key: str, market: dict) -> dict:
     return {"signal": "HOLD", "jistota": 0.0, "duvod": ""}
 
 
+COUNCIL_FILE = "results/council.json"
+
+
+def load_external_council(path: str = COUNCIL_FILE, max_age_hours: float = 20, now=None) -> list | None:
+    """Verdikt, který každou noc zapíše naplánovaná úloha v Claude (rešerše zpráv a politiky).
+
+    Vrací hlasy jen tehdy, když je soubor čerstvý; jinak None a bot použije API nebo pravidla.
+    """
+    from datetime import datetime, timezone
+    if not os.path.exists(path):
+        return None
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+        created = datetime.fromisoformat(d["created_utc"].replace("Z", "+00:00"))
+        now = now or datetime.now(timezone.utc)
+        if (now - created).total_seconds() > max_age_hours * 3600:
+            return None
+        votes = []
+        for v in d["votes"]:
+            p = _parse(json.dumps(v))
+            votes.append({"agent": str(v.get("agent", "?"))[:40], "zdroj": "Claude (denní rešerše)", **p})
+        return votes or None
+    except Exception:
+        return None
+
+
 def ask_council(market: dict, headlines: dict, client=None) -> list:
     """Zeptá se všech agentů. client = anthropic.Anthropic() nebo None (pak pravidla)."""
     if client is None and os.getenv("ANTHROPIC_API_KEY"):

@@ -87,7 +87,7 @@ def main():
     }
     trend_on = market["sma10"] > market["sma100"]
 
-    votes = agents.ask_council(market, headlines)
+    votes = agents.load_external_council() or agents.ask_council(market, headlines)
     score = agents.council_score(votes)
 
     broker = AlpacaPaperBroker() if a.broker == "alpaca" else LocalPaperBroker()

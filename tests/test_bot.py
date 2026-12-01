@@ -9,7 +9,7 @@ from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from bot import agents, risk  # noqa: E402
+from bot import agents, config, risk  # noqa: E402
 from bot.broker import LocalPaperBroker, AlpacaPaperBroker  # noqa: E402
 
 MARKET = {"cena": 100.0, "sma10": 105.0, "sma100": 95.0, "sma200": 90.0, "rsi14": 55.0, "fear_greed": 50}
@@ -58,6 +58,33 @@ class TestAgents(unittest.TestCase):
         self.assertIn("Nová cla na čipy", ctx)
 
 
+class TestExternalCouncil(unittest.TestCase):
+    def _write(self, created):
+        p = os.path.join(tempfile.mkdtemp(), "council.json")
+        json.dump({"created_utc": created, "summary": "x", "votes": [
+            {"agent": "Makro investor", "signal": "sell", "jistota": 0.7, "duvod": "Fed"},
+            {"agent": "Analytik zpráv a politiky", "signal": "BUY", "jistota": 0.4, "duvod": "ETF"}]}, open(p, "w"))
+        return p
+
+    def test_fresh_file_is_used(self):
+        from datetime import datetime, timezone
+        p = self._write("2026-12-02T00:00:00Z")
+        v = agents.load_external_council(p, now=datetime(2026, 12, 2, 0, 30, tzinfo=timezone.utc))
+        self.assertEqual([x["signal"] for x in v], ["SELL", "BUY"])
+        self.assertTrue(all(x["zdroj"].startswith("Claude") for x in v))
+
+    def test_old_file_is_ignored(self):
+        from datetime import datetime, timezone
+        p = self._write("2026-11-30T00:00:00Z")
+        self.assertIsNone(agents.load_external_council(p, now=datetime(2026, 12, 2, 0, 30, tzinfo=timezone.utc)))
+
+    def test_missing_or_broken_file(self):
+        self.assertIsNone(agents.load_external_council("neexistuje.json"))
+        p = os.path.join(tempfile.mkdtemp(), "c.json")
+        open(p, "w").write("{rozbité")
+        self.assertIsNone(agents.load_external_council(p))
+
+
 class TestRisk(unittest.TestCase):
     R = risk.RiskRules()
 
@@ -90,7 +117,7 @@ class TestBrokers(unittest.TestCase):
         p = os.path.join(tempfile.mkdtemp(), "acct.json")
         b = LocalPaperBroker(p)
         b.buy_usd(5000, 100)
-        self.assertAlmostEqual(b.btc_qty(), 5000 * 0.999 / 100.05, places=6)
+        self.assertAlmostEqual(b.btc_qty(), 5000 * (1 - config.FEE) / 100.05, places=6)
         b.sell_qty(b.btc_qty(), 110)
         self.assertEqual(b.btc_qty(), 0)
         self.assertGreater(b.equity(110), 10000)
@@ -125,6 +152,7 @@ class TestFullCycle(unittest.TestCase):
              mock.patch.object(run_live, "STATE", os.path.join(d, "s.json")), \
              mock.patch.object(run_live, "JOURNAL", os.path.join(d, "j.csv")), \
              mock.patch.object(run_live, "LocalPaperBroker", lambda: LocalPaperBroker(os.path.join(d, "a.json"))), \
+             mock.patch.object(run_live.agents, "load_external_council", return_value=None), \
              mock.patch.object(run_live.agents, "ask_council",
                                return_value=[{"agent": "x", "zdroj": "AI", "signal": "BUY", "jistota": 0.9, "duvod": "ok"}]), \
              mock.patch.object(sys, "argv", ["run_live.py", "--offline"]):
