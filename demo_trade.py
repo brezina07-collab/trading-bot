@@ -35,6 +35,11 @@ def main():
 
     b = AlpacaPaperBroker()
     c = b.c
+    leftover = b.btc_qty()
+    if leftover > 0:
+        print(f"Nejdřív uzavírám zbytek z minula ({leftover:.6f} BTC) …")
+        wait_filled(c, c.close_position(SYMBOL.replace("/", "")).id)
+        time.sleep(3)
     start_eq = b.equity()
     print(f"DEMO účet {b.account_number} | hodnota před obchodem: {start_eq:,.2f} $")
 
@@ -52,15 +57,17 @@ def main():
         p = c.get_open_position(SYMBOL.replace("/", ""))
         print(f"   +{min(i + 15, a.hold):>3} s: cena {float(p.current_price):,.2f} $ | zisk/ztráta {float(p.unrealized_pl):+.2f} $")
 
-    print(f"\n3) Posílám PRODEJ {qty:.6f} BTC …")
-    sell = c.submit_order(MarketOrderRequest(symbol=SYMBOL, qty=qty, side=OrderSide.SELL, time_in_force=TimeInForce.GTC))
+    # Alpaca strhává poplatek přímo v BTC, proto prodáváme celou skutečnou pozici, ne nakoupené množství.
+    have = float(c.get_open_position(SYMBOL.replace("/", "")).qty)
+    print(f"\n3) Posílám PRODEJ celé pozice {have:.6f} BTC (o poplatek méně než nákup) …")
+    sell = c.close_position(SYMBOL.replace("/", ""))
     sell = wait_filled(c, sell.id)
     sprice = float(sell.filled_avg_price)
-    print(f"   ✅ Prodáno za průměrnou cenu {sprice:,.2f} $ (objednávka {sell.id})")
+    print(f"   ✅ Prodáno {float(sell.filled_qty):.6f} BTC za průměrnou cenu {sprice:,.2f} $ (objednávka {sell.id})")
 
-    pl = qty * (sprice - bprice)
     time.sleep(3)
-    print(f"\nVýsledek obchodu: {pl:+.2f} $ (bez poplatků) | hodnota účtu teď: {b.equity():,.2f} $")
+    end_eq = b.equity()
+    print(f"\nVýsledek: hodnota účtu {start_eq:,.2f} $ → {end_eq:,.2f} $ ({end_eq - start_eq:+.2f} $ včetně poplatků)")
     print("Obchody uvidíš v Alpaca dashboardu (Paper účet) v sekci Orders / Activities.")
 
 
