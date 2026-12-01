@@ -142,25 +142,90 @@ class TestBrokers(unittest.TestCase):
             self.assertIn("ord-1", msg)
 
 
+class TestEngine(unittest.TestCase):
+    from bot.engine import Params
+    P = Params(ema_len=24, rsi_max=80, stop_atr=5, cooldown_h=24)
+    ROW = {"close": 100.0, "regime": 1.0, "ema": 95.0, "rsi": 55.0, "atr": 2.0}
+
+    def d(self, row=None, **st):
+        from bot.engine import decide
+        state = {"in_pos": False, "peak": None, "cooldown_left": 0}
+        state.update(st)
+        return decide({**self.ROW, **(row or {})}, state, self.P, st.pop("council", 0.0) if "council" in st else 0.0)[0]
+
+    def test_buy_when_all_ok(self):
+        self.assertEqual(self.d(), "BUY")
+
+    def test_wait_in_downtrend(self):
+        self.assertEqual(self.d({"regime": 0.0}), "WAIT")
+
+    def test_wait_below_ema_or_overheated(self):
+        self.assertEqual(self.d({"ema": 101.0}), "WAIT")
+        self.assertEqual(self.d({"rsi": 85.0}), "WAIT")
+
+    def test_wait_in_cooldown(self):
+        self.assertEqual(self.d(cooldown_left=5), "WAIT")
+
+    def test_council_veto_blocks_entry_only(self):
+        from bot.engine import decide
+        st = {"in_pos": False, "peak": None, "cooldown_left": 0}
+        self.assertEqual(decide(self.ROW, st, self.P, -0.6)[0], "WAIT")
+        st_in = {"in_pos": True, "peak": 100.0, "cooldown_left": 0}
+        self.assertEqual(decide(self.ROW, st_in, self.P, -0.6)[0], "HOLD")
+
+    def test_exit_on_regime_flip_and_trailing_stop(self):
+        self.assertEqual(self.d({"regime": 0.0}, in_pos=True, peak=100.0), "SELL")
+        self.assertEqual(self.d({"close": 89.0}, in_pos=True, peak=100.0), "SELL")   # 100 - 5*2 = 90
+        self.assertEqual(self.d({"close": 95.0}, in_pos=True, peak=100.0), "HOLD")
+
+    def test_backtest_no_lookahead_and_fees(self):
+        import pandas as pd
+        from bot.engine import Params, backtest
+        h = pd.read_csv("data/BTC-USD-1h.csv", parse_dates=["Date"]).set_index("Date").loc["2023-01-01":"2023-12-31"]
+        r0 = backtest(h, Params(fast=5, slow=20), 0.0, 0.0)
+        r1 = backtest(h, Params(fast=5, slow=20), 0.0025, 0.0005)
+        self.assertGreater(r0["zisk_pct"], r1["zisk_pct"])     # poplatky musí výsledek zhoršit
+        self.assertGreater(r1["nakupu"], 0)
+
+
 class TestFullCycle(unittest.TestCase):
-    def test_cycle_buys_when_trend_up_and_council_agrees(self):
+    def _run(self, h, votes, broker_path, d):
         import run_live
-        from bot.backtest import load_data
-        df = load_data().loc[:"2024-03-01"]  # období silného růstu
-        d = tempfile.mkdtemp()
-        with mock.patch.object(run_live, "fetch_prices", return_value=df), \
+        with mock.patch.object(run_live, "fetch_hourly", return_value=h), \
              mock.patch.object(run_live, "STATE", os.path.join(d, "s.json")), \
              mock.patch.object(run_live, "JOURNAL", os.path.join(d, "j.csv")), \
-             mock.patch.object(run_live, "LocalPaperBroker", lambda: LocalPaperBroker(os.path.join(d, "a.json"))), \
-             mock.patch.object(run_live.agents, "load_external_council", return_value=None), \
-             mock.patch.object(run_live.agents, "ask_council",
-                               return_value=[{"agent": "x", "zdroj": "AI", "signal": "BUY", "jistota": 0.9, "duvod": "ok"}]), \
+             mock.patch.object(run_live, "STATUS", os.path.join(d, "STATUS.md")), \
+             mock.patch.object(run_live, "LocalPaperBroker", lambda: LocalPaperBroker(broker_path)), \
+             mock.patch.object(run_live.agents, "load_external_council", return_value=votes), \
              mock.patch.object(sys, "argv", ["run_live.py", "--offline"]):
             run_live.main()
-        acct = json.load(open(os.path.join(d, "a.json")))
-        self.assertGreater(acct["btc"], 0)
-        self.assertAlmostEqual(acct["cash"], 5000, delta=1)  # max 50 % účtu
-        self.assertIn("plná pozice", open(os.path.join(d, "j.csv"), encoding="utf-8").read())
+
+    def test_buys_in_uptrend_then_sells_in_downtrend(self):
+        import pandas as pd
+        h = pd.read_csv("data/BTC-USD-1h.csv", parse_dates=["Date"]).set_index("Date")
+        d = tempfile.mkdtemp()
+        acct = os.path.join(d, "a.json")
+        self._run(h.loc[:"2024-03-01 12:00"], None, acct, d)            # silný růst
+        a1 = json.load(open(acct))
+        self.assertGreater(a1["btc"], 0)
+        self.assertAlmostEqual(a1["cash"], 5000, delta=5)              # max 50 % účtu
+        status = open(os.path.join(d, "STATUS.md"), encoding="utf-8").read()
+        self.assertIn("BUY", status)
+        self._run(h.loc[:"2026-11-30 12:00"], None, acct, d)            # sestupný trend
+        a2 = json.load(open(acct))
+        self.assertEqual(a2["btc"], 0)
+        journal = open(os.path.join(d, "j.csv"), encoding="utf-8").read()
+        self.assertIn("SELL", journal)
+
+    def test_council_veto_blocks_buy(self):
+        import pandas as pd
+        h = pd.read_csv("data/BTC-USD-1h.csv", parse_dates=["Date"]).set_index("Date").loc[:"2024-03-01 12:00"]
+        d = tempfile.mkdtemp()
+        acct = os.path.join(d, "a.json")
+        veto = [{"agent": "x", "zdroj": "Claude", "signal": "SELL", "jistota": 0.9, "duvod": "zprávy"}]
+        self._run(h, veto, acct, d)
+        self.assertFalse(os.path.exists(acct))                          # žádný obchod = účet beze změny
+        self.assertIn("AI rada je silně proti", open(os.path.join(d, "j.csv"), encoding="utf-8").read())
 
 
 if __name__ == "__main__":

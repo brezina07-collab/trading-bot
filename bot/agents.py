@@ -94,7 +94,7 @@ def _rule_based(key: str, market: dict) -> dict:
 COUNCIL_FILE = "results/council.json"
 
 
-def load_external_council(path: str = COUNCIL_FILE, max_age_hours: float = 20, now=None) -> list | None:
+def load_external_council(path: str = COUNCIL_FILE, max_age_hours: float = 26, now=None) -> list | None:
     """Verdikt, který každou noc zapíše naplánovaná úloha v Claude (rešerše zpráv a politiky).
 
     Vrací hlasy jen tehdy, když je soubor čerstvý; jinak None a bot použije API nebo pravidla.

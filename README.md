@@ -18,7 +18,19 @@ titulky: krypto, Fed, cla, SEC ─┤──► AI RADA 4 agentů ──► skór
                        objednávka na DEMO účtu + zápis do results/journal.csv
 ```
 
-## Co jsem zjistil při testování
+
+## Verze 3: nepřetržitý běh (od 1. 12. 2026)
+- **Každou hodinu** GitHub spustí `run_live.py`. Bot stáhne hodinová data a rozhodne **BUY / HOLD / SELL / WAIT**.
+- Pravidla vstupu a výstupu jsou v `bot/engine.py`. Stejný kód běží v testu (`run_hourly_backtest.py`) i naostro.
+- **Stav bota** najdeš kdykoli v souboru **STATUS.md** (otevřeš ho na GitHubu i z mobilu).
+- **AI rada** se aktualizuje jednou denně ve 0:45 (naplánovaná úloha v Claude) a platí 26 hodin. Může zablokovat nový nákup, nikdy nenutí koupit.
+- **Kill-switch:** když účet klesne o 20 % pod maximum, bot prodá a dál nenakupuje. Odblokování: v `results/live_state.json` přepiš `"halted": true` na `false`.
+- **Zastavení bota:** Actions → Trading bot (DEMO) → ⋯ → Disable workflow.
+
+### Proč se nekupuje a neprodává častěji
+Hodinový test 2024–2026 (poplatek 0,25 %): „jen denní trend“ +32,5 %, varianta s hodinovým načasováním vstupů a stop-lossy +19,7 %, koupit a držet +43,9 % (ale propad −55,8 %). Častější obchody přinesly víc poplatků a falešných signálů, proto bot hlídá trh každou hodinu, ale obchoduje jen při skutečné změně trendu.
+
+## Co jsem zjistil při testování (verze 2, denní data)
 | Strategie (test 2022–2026, ladění 2018–2021) | Zisk | Max. propad |
 |---|---|---|
 | Koupit a držet | +39,7 % | −66,9 % |

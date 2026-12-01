@@ -1,0 +1,172 @@
+{
+ "rows": [
+  {
+   "strategie": "v2: jen denní trend",
+   "nastaveni": "fast=10, slow=100, ema_len=0, rsi_max=101.0, stop_atr=0.0, cooldown_h=0",
+   "trenink_zisk_pct": 24.5,
+   "trenink_rocne_pct": 8.6,
+   "trenink_max_propad_pct": -44.9,
+   "trenink_sharpe": 0.41,
+   "trenink_nakupu": 7,
+   "test_zisk_pct": 32.5,
+   "test_rocne_pct": 10.1,
+   "test_max_propad_pct": -43.0,
+   "test_sharpe": 0.42,
+   "test_nakupu": 9
+  },
+  {
+   "strategie": "v3: nejlepší z ladění",
+   "nastaveni": "fast=10, slow=100, ema_len=72, rsi_max=101.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_zisk_pct": 65.9,
+   "trenink_rocne_pct": 20.9,
+   "trenink_max_propad_pct": -32.4,
+   "trenink_sharpe": 0.72,
+   "trenink_nakupu": 19,
+   "test_zisk_pct": 19.7,
+   "test_rocne_pct": 6.4,
+   "test_max_propad_pct": -41.7,
+   "test_sharpe": 0.31,
+   "test_nakupu": 34
+  },
+  {
+   "strategie": "Koupit a držet",
+   "nastaveni": "—",
+   "trenink_zisk_pct": -27.1,
+   "trenink_max_propad_pct": -77.2,
+   "trenink_sharpe": 0.12,
+   "trenink_nakupu": 1,
+   "test_zisk_pct": 43.9,
+   "test_max_propad_pct": -55.8,
+   "test_sharpe": 0.47,
+   "test_nakupu": 1
+  }
+ ],
+ "top10": [
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=72, rsi_max=101.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.72,
+   "test": {
+    "zisk_pct": 19.7,
+    "rocne_pct": 6.4,
+    "max_propad_pct": -41.7,
+    "sharpe": 0.31,
+    "nakupu": 34
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=72, rsi_max=80.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.72,
+   "test": {
+    "zisk_pct": 19.7,
+    "rocne_pct": 6.4,
+    "max_propad_pct": -41.7,
+    "sharpe": 0.31,
+    "nakupu": 34
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=72, rsi_max=101.0, stop_atr=0.0, cooldown_h=0",
+   "trenink_sharpe": 0.55,
+   "test": {
+    "zisk_pct": 31.7,
+    "rocne_pct": 9.9,
+    "max_propad_pct": -43.0,
+    "sharpe": 0.41,
+    "nakupu": 9
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=72, rsi_max=80.0, stop_atr=0.0, cooldown_h=0",
+   "trenink_sharpe": 0.55,
+   "test": {
+    "zisk_pct": 31.7,
+    "rocne_pct": 9.9,
+    "max_propad_pct": -43.0,
+    "sharpe": 0.41,
+    "nakupu": 9
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=24, rsi_max=101.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.5,
+   "test": {
+    "zisk_pct": 24.4,
+    "rocne_pct": 7.8,
+    "max_propad_pct": -38.9,
+    "sharpe": 0.35,
+    "nakupu": 35
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=24, rsi_max=80.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.5,
+   "test": {
+    "zisk_pct": 24.4,
+    "rocne_pct": 7.8,
+    "max_propad_pct": -38.9,
+    "sharpe": 0.35,
+    "nakupu": 35
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=0, rsi_max=101.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.43,
+   "test": {
+    "zisk_pct": 23.2,
+    "rocne_pct": 7.4,
+    "max_propad_pct": -37.2,
+    "sharpe": 0.34,
+    "nakupu": 37
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=0, rsi_max=80.0, stop_atr=15.0, cooldown_h=72",
+   "trenink_sharpe": 0.43,
+   "test": {
+    "zisk_pct": 23.2,
+    "rocne_pct": 7.4,
+    "max_propad_pct": -37.2,
+    "sharpe": 0.34,
+    "nakupu": 37
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=0, rsi_max=101.0, stop_atr=0.0, cooldown_h=0",
+   "trenink_sharpe": 0.41,
+   "test": {
+    "zisk_pct": 32.5,
+    "rocne_pct": 10.1,
+    "max_propad_pct": -43.0,
+    "sharpe": 0.42,
+    "nakupu": 9
+   }
+  },
+  {
+   "nastaveni": "fast=10, slow=100, ema_len=0, rsi_max=80.0, stop_atr=0.0, cooldown_h=0",
+   "trenink_sharpe": 0.41,
+   "test": {
+    "zisk_pct": 32.5,
+    "rocne_pct": 10.1,
+    "max_propad_pct": -43.0,
+    "sharpe": 0.42,
+    "nakupu": 9
+   }
+  }
+ ],
+ "best": {
+  "fast": 10,
+  "slow": 100,
+  "ema_len": 72,
+  "rsi_max": 101.0,
+  "stop_atr": 15.0,
+  "cooldown_h": 72
+ },
+ "train": [
+  "2021-05-01",
+  "2023-12-31"
+ ],
+ "test": [
+  "2024-01-01",
+  null
+ ]
+}

@@ -1,20 +1,21 @@
-# Spouští bota každý den na DEMO účtu Alpaca (virtuální peníze) a ukládá deník do repozitáře.
+# Bot v3 běží nepřetržitě: GitHub ho spouští KAŽDOU HODINU (24/7) na DEMO účtu Alpaca (virtuální peníze).
+# Zastavení: Actions -> Trading bot (DEMO) -> ⋯ -> Disable workflow.
 name: Trading bot (DEMO)
 
 on:
   schedule:
-    - cron: "17 0 * * *"   # každý den v 00:17 UTC (01:17 českého času v zimě, 02:17 v létě)
+    - cron: "7 * * * *"    # každou hodinu v :07 (GitHub může běh o pár minut zpozdit)
   workflow_dispatch:       # tlačítko "Run workflow" pro ruční spuštění
 
 permissions:
-  contents: write          # aby mohl uložit deník obchodů
+  contents: write          # aby mohl uložit deník a STATUS.md
 
 concurrency: trading-bot   # nikdy dva běhy najednou
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -29,17 +30,16 @@ jobs:
       - name: Kontrola (testy)
         run: python -m unittest discover tests
 
-      - name: Jeden den bota na DEMO účtu Alpaca
+      - name: Jedna hodina bota na DEMO účtu Alpaca
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python run_live.py --broker alpaca
 
-      - name: Uložit deník
+      - name: Uložit deník a přehled
         run: |
           git config user.name "trading-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add results/journal.csv results/live_state.json
-          git commit -m "Deník bota $(date -u +%F)" || echo "Nic nového k uložení"
-          git push
+          git add results/journal.csv results/live_state.json STATUS.md
+          git commit -m "Bot $(date -u '+%F %H:%M')" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

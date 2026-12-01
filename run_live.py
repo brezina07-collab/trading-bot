@@ -1,11 +1,12 @@
-"""Jeden cyklus chytrého bota: data -> nálada -> zprávy -> AI rada -> risk manager -> objednávka na DEMO účtu.
+"""Bot v3 – jeden cyklus. GitHub ho pouští KAŽDOU HODINU (nepřetržitě, 24/7).
 
-Spuštění:
-    python run_live.py                   # virtuální lokální účet (nic nikam neposílá)
-    python run_live.py --broker alpaca   # DEMO účet Alpaca (paper trading, virtuální peníze)
-    python run_live.py --offline         # test bez internetu (data z CSV, bez zpráv)
+Cyklus: hodinová data -> režim trhu -> rozhodnutí VSTUP / DRŽ / VÝSTUP / ČEKEJ -> pojistky -> objednávka na DEMO účtu
+        -> zápis do results/journal.csv a přehled STATUS.md (ten si můžeš otevřít na GitHubu i z mobilu).
 
-Spouštěj 1× denně (Plánovač úloh ve Windows). Každé rozhodnutí se zapíše do results/journal.csv.
+Spuštění ručně:
+    python run_live.py                   # lokální virtuální účet
+    python run_live.py --broker alpaca   # DEMO účet Alpaca
+    python run_live.py --offline         # bez internetu, z data/BTC-USD-1h.csv
 """
 import argparse
 import csv
@@ -15,14 +16,16 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-from bot import agents, risk
-from bot.backtest import load_data
+from bot import agents
 from bot.broker import AlpacaPaperBroker, LocalPaperBroker
-from bot.indicators import atr, rsi, sma
-from bot.sentiment import fetch_fng_live, fetch_headlines, load_fng_history
+from bot.engine import Params, decide, prepare
+from bot.risk import RiskRules
 
 STATE = "results/live_state.json"
 JOURNAL = "results/journal.csv"
+STATUS = "STATUS.md"
+PARAMS = Params()          # pravidla, která v hodinovém testu 2024–2026 dopadla nejlépe (viz run_hourly_backtest.py)
+RULES = RiskRules()
 
 
 def load_env():
@@ -33,28 +36,76 @@ def load_env():
         pass
 
 
-def fetch_prices(offline: bool) -> pd.DataFrame:
-    """Denní svíčky BTC/USD. Pořadí: Alpaca (zdarma, bez klíče) -> Binance -> lokální CSV."""
-    if not offline:
-        try:
-            from alpaca.data.historical import CryptoHistoricalDataClient
-            from alpaca.data.requests import CryptoBarsRequest
-            from alpaca.data.timeframe import TimeFrame
-            start = pd.Timestamp.utcnow() - pd.Timedelta(days=400)
-            bars = CryptoHistoricalDataClient().get_crypto_bars(
-                CryptoBarsRequest(symbol_or_symbols="BTC/USD", timeframe=TimeFrame.Day, start=start)).df
-            df = bars.reset_index().set_index("timestamp")[["open", "high", "low", "close", "volume"]]
-            df.columns = ["Open", "High", "Low", "Close", "Volume"]
-            df.index = df.index.tz_localize(None).normalize()
-            return df.iloc[:-1]  # dnešní svíčka není uzavřená
-        except Exception as e:
-            print(f"Alpaca data nedostupná ({type(e).__name__}), zkouším Binance…")
-            try:
-                from paper_trade import fetch_binance
-                return fetch_binance()
-            except Exception as e2:
-                print(f"Binance nedostupná ({type(e2).__name__}), používám lokální CSV.")
-    return load_data()
+def fetch_hourly(offline: bool) -> pd.DataFrame:
+    """Hodinové svíčky BTC/USD za posledních ~150 dní (Alpaca, zdarma). Poslední neuzavřená hodina se zahodí."""
+    if offline:
+        h = pd.read_csv("data/BTC-USD-1h.csv", parse_dates=["Date"]).set_index("Date").sort_index()
+        return h
+    from alpaca.data.historical import CryptoHistoricalDataClient
+    from alpaca.data.requests import CryptoBarsRequest
+    from alpaca.data.timeframe import TimeFrame
+    start = pd.Timestamp.utcnow() - pd.Timedelta(days=150)
+    df = CryptoHistoricalDataClient().get_crypto_bars(
+        CryptoBarsRequest(symbol_or_symbols="BTC/USD", timeframe=TimeFrame.Hour, start=start)).df.reset_index()
+    df = df.set_index("timestamp")[["open", "high", "low", "close", "volume"]]
+    df.columns = ["Open", "High", "Low", "Close", "Volume"]
+    df.index = df.index.tz_convert("UTC").tz_localize(None)
+    now_hour = pd.Timestamp.utcnow().tz_localize(None).floor("h")
+    return df[df.index < now_hour]
+
+
+def load_state(equity: float) -> dict:
+    if os.path.exists(STATE):
+        s = json.load(open(STATE, encoding="utf-8"))
+    else:
+        s = {}
+    s.setdefault("start_equity", equity)
+    s.setdefault("start_time", datetime.now(timezone.utc).isoformat(timespec="minutes"))
+    s.setdefault("peak_equity", equity)
+    s.setdefault("peak", None)
+    s.setdefault("cooldown_until", None)
+    s.setdefault("halted", False)
+    return s
+
+
+def write_status(s, market, action, why, equity, qty, price, council_votes):
+    pl = equity - s["start_equity"]
+    rows = []
+    if os.path.exists(JOURNAL):
+        with open(JOURNAL, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+    trades = [r for r in rows if r["akce"] in ("BUY", "SELL")]
+    lines = [
+        "# Stav trading bota (DEMO účet)",
+        "",
+        f"_Aktualizováno: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC · bot běží každou hodinu_",
+        "",
+        "| | |", "|---|---|",
+        f"| Cena BTC | {price:,.0f} $ |",
+        f"| Režim trhu (denní trend) | {'📈 NAHORU – může obchodovat' if market['regime'] else '📉 DOLŮ – čeká mimo trh'} |",
+        f"| Poslední rozhodnutí | **{action}** – {why} |",
+        f"| Pozice | {qty:.6f} BTC ({qty * price:,.0f} $) |",
+        f"| Hodnota účtu | {equity:,.2f} $ |",
+        f"| Výsledek od spuštění ({s['start_time'][:10]}) | {pl:+,.2f} $ ({pl / s['start_equity'] * 100:+.2f} %) |",
+        f"| Pojistka (kill-switch) | {'🛑 AKTIVNÍ – nenakupuje' if s['halted'] else 'v pořádku'} |",
+        "",
+        "## AI rada (denní rešerše zpráv)",
+    ]
+    if council_votes:
+        lines += ["| Agent | Hlas | Jistota | Důvod |", "|---|---|---|---|"]
+        lines += [f"| {v['agent']} | {v['signal']} | {v['jistota']:.1f} | {v['duvod']} |" for v in council_votes]
+    else:
+        lines.append("Dnes žádný čerstvý verdikt – bot rozhoduje jen podle trhu.")
+    lines += ["", f"## Poslední obchody ({len(trades)} celkem)"]
+    if trades:
+        lines += ["| Čas (UTC) | Akce | Cena | Důvod |", "|---|---|---|---|"]
+        lines += [f"| {r['cas_utc'][:16]} | {r['akce']} | {float(r['cena']):,.0f} $ | {r['duvod']} |" for r in trades[-10:][::-1]]
+    else:
+        lines.append("Zatím žádný obchod.")
+    lines += ["", "## Jak bota zastavit",
+              "GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**. "
+              "Zapnutí stejně přes **Enable workflow**."]
+    open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 
 def main():
@@ -64,73 +115,72 @@ def main():
     a = ap.parse_args()
     load_env()
 
-    df = fetch_prices(a.offline)
-    close = df["Close"]
-    try:
-        fng = load_fng_history() if a.offline else fetch_fng_live()
-    except Exception:
-        fng = load_fng_history()
-    headlines = {} if a.offline else fetch_headlines()
-
-    price = float(close.iloc[-1])
-    market = {
-        "datum posledni svicky": str(df.index[-1].date()),
-        "cena": round(price, 2),
-        "zmena 7 dni %": round((price / close.iloc[-8] - 1) * 100, 1),
-        "zmena 30 dni %": round((price / close.iloc[-31] - 1) * 100, 1),
-        "sma10": round(float(sma(close, 10).iloc[-1]), 2),
-        "sma100": round(float(sma(close, 100).iloc[-1]), 2),
-        "sma200": round(float(sma(close, 200).iloc[-1]), 2),
-        "rsi14": round(float(rsi(close).iloc[-1]), 1),
-        "fear_greed": int(fng.iloc[-1]) if len(fng) else None,
-        "fear_greed_prumer_7d": round(float(fng.iloc[-7:].mean()), 1) if len(fng) else None,
-    }
-    trend_on = market["sma10"] > market["sma100"]
-
-    votes = agents.load_external_council() or agents.ask_council(market, headlines)
-    score = agents.council_score(votes)
+    h = fetch_hourly(a.offline)
+    ind = prepare(h, PARAMS).dropna()
+    row = ind.iloc[-1]
+    price = float(row["close"])
 
     broker = AlpacaPaperBroker() if a.broker == "alpaca" else LocalPaperBroker()
     equity = broker.equity(price)
-    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"peak_equity": equity, "peak_since_entry": None}
-    state["peak_equity"] = max(state["peak_equity"], equity)
     qty = broker.btc_qty()
-    if qty > 0:
-        state["peak_since_entry"] = max(state["peak_since_entry"] or price, price)
-    else:
-        state["peak_since_entry"] = None
+    s = load_state(equity)
+    s["peak_equity"] = max(s["peak_equity"], equity)
+    now = pd.Timestamp.utcnow().tz_localize(None)
 
-    target_pct, why = risk.target_exposure(trend_on, score, equity, state["peak_equity"], price,
-                                           state["peak_since_entry"], float(atr(df).iloc[-1]), risk.RiskRules())
-    current_usd = qty * price
-    diff = target_pct * equity - current_usd
-    action = "žádná změna"
-    if abs(diff) >= risk.RiskRules().min_rebalance_pct * equity:
-        if diff > 0:
-            action = broker.buy_usd(diff, price)
-            state["peak_since_entry"] = state["peak_since_entry"] or price
+    in_pos = qty * price > 0.01 * equity          # drobné zbytky po poplatcích nepočítáme jako pozici
+    if in_pos:
+        s["peak"] = max(s["peak"] or price, price)
+    cooldown_left = 0
+    if s["cooldown_until"]:
+        cooldown_left = max(0, int((pd.Timestamp(s["cooldown_until"]) - now).total_seconds() // 3600))
+
+    votes = agents.load_external_council(max_age_hours=26)
+    council = agents.council_score(votes) if votes else 0.0
+    action, why = decide(row, {"in_pos": in_pos, "peak": s["peak"], "cooldown_left": cooldown_left}, PARAMS, council)
+
+    # Pojistka: účet o víc než 20 % pod maximem -> zavřít a nenakupovat, dokud to Jiří neodblokuje.
+    if equity < s["peak_equity"] * (1 - RULES.kill_switch_dd):
+        s["halted"] = True
+    if s["halted"]:
+        action, why = ("SELL", "KILL-SWITCH: účet je víc než 20 % pod maximem") if in_pos else ("WAIT", "KILL-SWITCH aktivní – nenakupuji")
+
+    result = "—"
+    if action == "BUY":
+        usd = RULES.max_position_pct * equity - qty * price
+        if usd > RULES.min_rebalance_pct * equity:
+            result = broker.buy_usd(usd, price)
+            s["peak"] = price
         else:
-            action = broker.sell_qty(min(qty, -diff / price), price)
-            if target_pct == 0:
-                state["peak_since_entry"] = None
-    json.dump(state, open(STATE, "w", encoding="utf-8"), indent=1)
+            action, why = "HOLD", why + " (pozice už je plná)"
+    elif action == "SELL" and qty > 0:
+        result = broker.sell_qty(qty, price)
+        if why.startswith("Trailing"):
+            s["cooldown_until"] = (now + pd.Timedelta(hours=PARAMS.cooldown_h)).isoformat()
+        s["peak"] = None
+    if not in_pos and action != "BUY":
+        s["peak"] = None
 
-    print(f"\n=== {datetime.now():%Y-%m-%d %H:%M} | BTC {price:,.0f} $ | Fear&Greed {market['fear_greed']} ===")
-    for v in votes:
-        print(f"  {v['agent']:28} {v['signal']:4} ({v['jistota']:.1f}) [{v['zdroj']}] {v['duvod']}")
-    print(f"  Skóre rady: {score:+.2f}")
-    print(f"  Risk manager: {why}")
-    print(f"  Cíl: {target_pct * 100:.0f} % účtu v BTC | Akce: {action}")
-    print(f"  Účet: {broker.equity(price):,.2f} $ ({a.broker})")
+    equity_after = broker.equity(price)
+    qty_after = broker.btc_qty()
+    json.dump(s, open(STATE, "w", encoding="utf-8"), indent=1)
+
+    print(f"=== {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC | BTC {price:,.0f} $ | režim {'NAHORU' if row['regime'] else 'DOLŮ'} | RSI {row['rsi']:.0f} ===")
+    if votes:
+        for v in votes:
+            print(f"  {v['agent']:28} {v['signal']:4} ({v['jistota']:.1f}) {v['duvod']}")
+    print(f"  Skóre AI rady: {council:+.2f}")
+    print(f"  Rozhodnutí: {action} – {why}")
+    print(f"  Provedeno: {result}")
+    print(f"  Účet: {equity_after:,.2f} $ | pozice {qty_after:.6f} BTC ({a.broker})")
 
     new = not os.path.exists(JOURNAL)
     with open(JOURNAL, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
-            w.writerow(["cas_utc", "broker", "cena", "fear_greed", "trend", "skore_rady", "cil_pct", "akce", "duvod", "ucet_usd", "hlasy"])
-        w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), a.broker, round(price, 2), market["fear_greed"],
-                    int(trend_on), round(score, 3), target_pct, action, why, round(broker.equity(price), 2),
-                    json.dumps(votes, ensure_ascii=False)])
+            w.writerow(["cas_utc", "broker", "cena", "rezim", "rsi", "skore_rady", "akce", "duvod", "provedeno", "ucet_usd", "btc"])
+        w.writerow([datetime.now(timezone.utc).isoformat(timespec="seconds"), a.broker, round(price, 2), int(row["regime"]),
+                    round(float(row["rsi"]), 1), round(council, 3), action, why, result, round(equity_after, 2), round(qty_after, 6)])
+    write_status(s, {"regime": int(row["regime"])}, action, why, equity_after, qty_after, price, votes)
 
 
 if __name__ == "__main__":
