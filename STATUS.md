@@ -1,6 +1,6 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-01 11:06 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-01 11:40 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
@@ -11,6 +11,12 @@ _Aktualizováno: 2026-12-01 11:06 UTC · bot běží každou hodinu_
 | Hodnota účtu | 99,993.94 $ |
 | Výsledek od spuštění (2026-12-01) | +0.00 $ (+0.00 %) |
 | Pojistka (kill-switch) | v pořádku |
+
+## Graf ceny a obchodů
+![Cena BTC](charts/cena.png)
+
+## Vývoj účtu
+![Účet](charts/ucet.png)
 
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
