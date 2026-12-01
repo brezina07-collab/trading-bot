@@ -1,0 +1,25 @@
+# Jednorázová kontrola: dostane se GitHub k Binance / Bybit?
+name: Kontrola připojení k burzám
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test
+        run: |
+          for u in \
+            "https://api.binance.com/api/v3/ping" \
+            "https://fapi.binance.com/fapi/v1/ping" \
+            "https://demo-fapi.binance.com/fapi/v1/ping" \
+            "https://testnet.binancefuture.com/fapi/v1/ping" \
+            "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-01.zip" \
+            "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip" \
+            "https://api.bybit.com/v5/market/time" \
+            "https://api-demo.bybit.com/v5/market/time"; do
+            echo "$u -> $(curl -s -o /dev/null -w '%{http_code}' -m 15 "$u")"
+          done
+          curl -s -m 10 https://ipinfo.io/country || true
