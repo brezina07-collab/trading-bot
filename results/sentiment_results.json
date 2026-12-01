@@ -1,0 +1,48 @@
+{
+ "rows": [
+  {
+   "strategie": "Buy & Hold",
+   "nastaveni": "—",
+   "zkouseno_kombinaci": 1,
+   "trenink_sharpe": 0.94,
+   "test_zisk_pct": 39.7,
+   "test_max_propad_pct": -66.9,
+   "test_sharpe": 0.41,
+   "test_obchodu": 0
+  },
+  {
+   "strategie": "SMA crossover",
+   "nastaveni": "fast=10, slow=100",
+   "zkouseno_kombinaci": 9,
+   "trenink_sharpe": 1.14,
+   "test_zisk_pct": 103.6,
+   "test_max_propad_pct": -38.9,
+   "test_sharpe": 0.67,
+   "test_obchodu": 11
+  },
+  {
+   "strategie": "SMA + nálada",
+   "nastaveni": "fast=10, slow=100, greed_cap=90",
+   "zkouseno_kombinaci": 27,
+   "trenink_sharpe": 0.87,
+   "test_zisk_pct": 90.4,
+   "test_max_propad_pct": -38.9,
+   "test_sharpe": 0.62,
+   "test_obchodu": 15
+  },
+  {
+   "strategie": "Kontrarián (nálada)",
+   "nastaveni": "buy_below=10, sell_above=60",
+   "zkouseno_kombinaci": 16,
+   "trenink_sharpe": 0.85,
+   "test_zisk_pct": -28.6,
+   "test_max_propad_pct": -50.3,
+   "test_sharpe": -0.17,
+   "test_obchodu": 1
+  }
+ ],
+ "period": [
+  "2018-02-01",
+  "2026-03-30"
+ ]
+}

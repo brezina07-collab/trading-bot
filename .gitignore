@@ -1,0 +1,4 @@
+.env
+results/local_paper_account.json
+results/dash_*
+__pycache__/

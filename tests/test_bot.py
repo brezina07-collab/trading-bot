@@ -1,0 +1,139 @@
+"""Testy bez internetu a bez API klíčů.  Spuštění:  python -m unittest discover tests -v"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from bot import agents, risk  # noqa: E402
+from bot.broker import LocalPaperBroker, AlpacaPaperBroker  # noqa: E402
+
+MARKET = {"cena": 100.0, "sma10": 105.0, "sma100": 95.0, "sma200": 90.0, "rsi14": 55.0, "fear_greed": 50}
+
+
+class FakeClient:
+    """Napodobí anthropic.Anthropic() – vrací předem daný text."""
+    def __init__(self, text):
+        self.text = text
+        self.messages = self
+        self.calls = 0
+
+    def create(self, **kw):
+        self.calls += 1
+        return mock.Mock(content=[mock.Mock(text=self.text)])
+
+
+class BrokenClient(FakeClient):
+    def create(self, **kw):
+        raise TimeoutError("api down")
+
+
+class TestAgents(unittest.TestCase):
+    def test_parse_messy_json(self):
+        v = agents._parse('Jasně! {"signal": "buy", "jistota": 1.7, "duvod": "trend"} hotovo')
+        self.assertEqual(v["signal"], "BUY")
+        self.assertEqual(v["jistota"], 1.0)
+
+    def test_parse_bad_signal_becomes_hold(self):
+        self.assertEqual(agents._parse('{"signal": "MOON"}')["signal"], "HOLD")
+
+    def test_ai_votes(self):
+        c = FakeClient('{"signal": "SELL", "jistota": 0.8, "duvod": "Fed zvedá sazby"}')
+        votes = agents.ask_council(MARKET, {"krypto": ["SEC schválila ETF"]}, client=c)
+        self.assertEqual(c.calls, len(agents.AGENTS))
+        self.assertTrue(all(v["zdroj"] == "AI" and v["signal"] == "SELL" for v in votes))
+        self.assertAlmostEqual(agents.council_score(votes), -1.0)
+
+    def test_fallback_when_ai_fails(self):
+        votes = agents.ask_council(MARKET, {}, client=BrokenClient(""))
+        self.assertTrue(all("pravidla" in v["zdroj"] for v in votes))
+        self.assertEqual(votes[0]["signal"], "BUY")  # trend agent: cena nad SMA200 a SMA10 > SMA100
+
+    def test_headlines_in_prompt(self):
+        ctx = agents.build_context(MARKET, {"politika": ["Nová cla na čipy"]})
+        self.assertIn("Nová cla na čipy", ctx)
+
+
+class TestRisk(unittest.TestCase):
+    R = risk.RiskRules()
+
+    def t(self, **kw):
+        base = dict(trend_on=True, council=0.5, equity=100, peak_equity=100, price=100, peak_since_entry=None, atr=2, rules=self.R)
+        base.update(kw)
+        return risk.target_exposure(**base)[0]
+
+    def test_full(self):
+        self.assertEqual(self.t(), 0.5)
+
+    def test_half_when_unsure(self):
+        self.assertEqual(self.t(council=0.0), 0.25)
+
+    def test_veto(self):
+        self.assertEqual(self.t(council=-0.6), 0.0)
+
+    def test_council_cannot_buy_against_trend(self):
+        self.assertEqual(self.t(trend_on=False, council=1.0), 0.0)
+
+    def test_kill_switch(self):
+        self.assertEqual(self.t(equity=79, peak_equity=100), 0.0)
+
+    def test_stop_loss(self):
+        self.assertEqual(self.t(price=93, peak_since_entry=100, atr=2), 0.0)
+
+
+class TestBrokers(unittest.TestCase):
+    def test_local_buy_sell(self):
+        p = os.path.join(tempfile.mkdtemp(), "acct.json")
+        b = LocalPaperBroker(p)
+        b.buy_usd(5000, 100)
+        self.assertAlmostEqual(b.btc_qty(), 5000 * 0.999 / 100.05, places=6)
+        b.sell_qty(b.btc_qty(), 110)
+        self.assertEqual(b.btc_qty(), 0)
+        self.assertGreater(b.equity(110), 10000)
+        self.assertTrue(os.path.exists(p))
+
+    def test_alpaca_needs_keys(self):
+        with mock.patch.dict(os.environ, {"ALPACA_API_KEY": "", "ALPACA_SECRET_KEY": ""}):
+            with self.assertRaises(SystemExit):
+                AlpacaPaperBroker()
+
+    def test_alpaca_is_paper_and_sends_notional(self):
+        from alpaca.trading.client import TradingClient
+        with mock.patch.dict(os.environ, {"ALPACA_API_KEY": "k", "ALPACA_SECRET_KEY": "s"}), \
+             mock.patch.object(TradingClient, "get_account", return_value=mock.Mock(account_number="PA123", equity="100000")), \
+             mock.patch.object(TradingClient, "submit_order", return_value=mock.Mock(id="ord-1")) as sub:
+            b = AlpacaPaperBroker()
+            self.assertIn("paper-api", b.c._base_url.value)
+            msg = b.buy_usd(1234.567)
+            req = sub.call_args[0][0]
+            self.assertEqual(req.symbol, "BTC/USD")
+            self.assertEqual(float(req.notional), 1234.57)
+            self.assertIn("ord-1", msg)
+
+
+class TestFullCycle(unittest.TestCase):
+    def test_cycle_buys_when_trend_up_and_council_agrees(self):
+        import run_live
+        from bot.backtest import load_data
+        df = load_data().loc[:"2024-03-01"]  # období silného růstu
+        d = tempfile.mkdtemp()
+        with mock.patch.object(run_live, "fetch_prices", return_value=df), \
+             mock.patch.object(run_live, "STATE", os.path.join(d, "s.json")), \
+             mock.patch.object(run_live, "JOURNAL", os.path.join(d, "j.csv")), \
+             mock.patch.object(run_live, "LocalPaperBroker", lambda: LocalPaperBroker(os.path.join(d, "a.json"))), \
+             mock.patch.object(run_live.agents, "ask_council",
+                               return_value=[{"agent": "x", "zdroj": "AI", "signal": "BUY", "jistota": 0.9, "duvod": "ok"}]), \
+             mock.patch.object(sys, "argv", ["run_live.py", "--offline"]):
+            run_live.main()
+        acct = json.load(open(os.path.join(d, "a.json")))
+        self.assertGreater(acct["btc"], 0)
+        self.assertAlmostEqual(acct["cash"], 5000, delta=1)  # max 50 % účtu
+        self.assertIn("plná pozice", open(os.path.join(d, "j.csv"), encoding="utf-8").read())
+
+
+if __name__ == "__main__":
+    unittest.main()

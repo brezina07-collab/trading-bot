@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+alpaca-py>=0.40
+anthropic>=0.40
+feedparser>=6.0
+python-dotenv>=1.0
