@@ -1,0 +1,30 @@
+# Ruční ukázka: koupí BTC za malou částku na DEMO účtu, chvíli drží a prodá.
+name: Ukázkový obchod (DEMO)
+
+on:
+  workflow_dispatch:
+    inputs:
+      usd:
+        description: "Za kolik dolarů koupit (virtuálních)"
+        default: "500"
+      hold:
+        description: "Kolik sekund pozici držet"
+        default: "60"
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ukázkový obchod
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python demo_trade.py --usd "${{ inputs.usd }}" --hold "${{ inputs.hold }}"
