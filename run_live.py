@@ -44,13 +44,13 @@ def fetch_hourly(offline: bool) -> pd.DataFrame:
     from alpaca.data.historical import CryptoHistoricalDataClient
     from alpaca.data.requests import CryptoBarsRequest
     from alpaca.data.timeframe import TimeFrame
-    start = pd.Timestamp.utcnow() - pd.Timedelta(days=150)
+    start = pd.Timestamp.now("UTC") - pd.Timedelta(days=150)
     df = CryptoHistoricalDataClient().get_crypto_bars(
         CryptoBarsRequest(symbol_or_symbols="BTC/USD", timeframe=TimeFrame.Hour, start=start)).df.reset_index()
     df = df.set_index("timestamp")[["open", "high", "low", "close", "volume"]]
     df.columns = ["Open", "High", "Low", "Close", "Volume"]
     df.index = df.index.tz_convert("UTC").tz_localize(None)
-    now_hour = pd.Timestamp.utcnow().tz_localize(None).floor("h")
+    now_hour = pd.Timestamp.now("UTC").tz_localize(None).floor("h")
     return df[df.index < now_hour]
 
 
@@ -125,7 +125,7 @@ def main():
     qty = broker.btc_qty()
     s = load_state(equity)
     s["peak_equity"] = max(s["peak_equity"], equity)
-    now = pd.Timestamp.utcnow().tz_localize(None)
+    now = pd.Timestamp.now("UTC").tz_localize(None)
 
     in_pos = qty * price > 0.01 * equity          # drobné zbytky po poplatcích nepočítáme jako pozici
     if in_pos:
