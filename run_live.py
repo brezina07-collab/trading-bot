@@ -37,14 +37,14 @@ def load_env():
 
 
 def fetch_hourly(offline: bool) -> pd.DataFrame:
-    """Hodinové svíčky BTC/USD za posledních ~150 dní (Alpaca, zdarma). Poslední neuzavřená hodina se zahodí."""
+    """Hodinové svíčky BTC/USD za posledních ~200 dní (Alpaca, zdarma). Poslední neuzavřená hodina se zahodí."""
     if offline:
         h = pd.read_csv("data/BTC-USD-1h.csv", parse_dates=["Date"]).set_index("Date").sort_index()
         return h
     from alpaca.data.historical import CryptoHistoricalDataClient
     from alpaca.data.requests import CryptoBarsRequest
     from alpaca.data.timeframe import TimeFrame
-    start = pd.Timestamp.now("UTC") - pd.Timedelta(days=150)
+    start = pd.Timestamp.now("UTC") - pd.Timedelta(days=200)
     df = CryptoHistoricalDataClient().get_crypto_bars(
         CryptoBarsRequest(symbol_or_symbols="BTC/USD", timeframe=TimeFrame.Hour, start=start)).df.reset_index()
     df = df.set_index("timestamp")[["open", "high", "low", "close", "volume"]]
