@@ -1,48 +1,18 @@
 {
- "created_utc": "2026-12-01T23:46:45Z",
- "souhrn": "BTC po listopadovém propadu zhruba o 22 % (z ~77,9 tis. na ~60,4 tis. $) stagnuje kolem 60 tisíc $; americké spotové BTC ETF měly v listopadu rekordní čistý odliv asi 6,2 mld. $. Trhy téměř jistě (CME FedWatch ~99,6 %) počítají se zvýšením sazeb Fedu na zasedání 8.–9. prosince, výnos 10letých dluhopisů USA se blíží 5 % a dolar je poblíž 20měsíčních maxim. V pátek 4. 12. vychází zpráva o zaměstnanosti, 10. 12. inflace CPI. Americký zákon CLARITY o struktuře kryptotrhu stojí, SEC a CFTC postupují jen přes vlastní návrhy pravidel. Bitfinex varuje před možným prosincovým poklesem do pásma 47–56 tis. $.",
- "zdroje": [
-  {
-   "titulek": "The Block: Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows (1. 12. 2026)",
-   "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
-  },
-  {
-   "titulek": "Bitcoin.com: Bitcoin's Brutal November Sets Stage for a Painful December, Bitfinex Warns (1. 12. 2026)",
-   "url": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
-  },
-  {
-   "titulek": "Tickmill: Daily Market Outlook, December 1, 2026",
-   "url": "https://www.tickmill.com/blog/daily-market-outlook-december-1-2026"
-  },
-  {
-   "titulek": "crypto.news: What the SEC and CFTC can do while the CLARITY Act stalls (30. 11. 2026)",
-   "url": "https://crypto.news/what-the-sec-and-cftc-can-do-while-the-clarity-act-stalls/"
-  }
- ],
- "votes": [
-  {
-   "agent": "Trendový obchodník",
-   "signal": "SELL",
-   "jistota": 0.75,
-   "duvod": "Cena spadla za listopad o ~22 % a denní trend zůstává dolů, odraz k 60 tisícům $ trend nemění. Pod 200denním průměrem se nedrží, čekám na obrat trendu."
-  },
-  {
-   "agent": "Makro investor",
-   "signal": "SELL",
-   "jistota": 0.7,
-   "duvod": "Trh téměř jistě čeká zvýšení sazeb Fedu 9. 12., výnos 10letých dluhopisů je u 5 % a dolar u 20měsíčních maxim – likvidita se utahuje. Asymetrie pro riziková aktiva teď chybí."
-  },
-  {
-   "agent": "Hodnotový skeptik",
-   "signal": "HOLD",
-   "jistota": 0.4,
-   "duvod": "Strach na trhu je velký, což bývá lepší chvíle než euforie, ale analytici (Bitfinex) připouštějí pokles až k 47 tisícům $. Nejdřív nepřijít o peníze, s nákupem počkat."
-  },
-  {
-   "agent": "Analytik zpráv a politiky",
-   "signal": "SELL",
-   "jistota": 0.6,
-   "duvod": "Rekordní listopadový odliv z BTC ETF (~6,2 mld. $), pokles nabídky stablecoinů o víc než 20 mld. $ a zaseknutý zákon CLARITY jsou negativní. Nejbližší katalyzátory (zaměstnanost 4. 12., Fed 9. 12.) spíš hrozí dalším tlakem."
-  }
- ]
+  "created_utc": "2026-12-02T23:47:00Z",
+  "souhrn": "Bitcoin se drží kolem 60 tisíc $ (2. 12. zhruba 59,6 tisíce $, −2,4 % za 24 h, za týden asi −12,5 %) a Crypto Fear & Greed index je na 11, tedy v extrémním strachu. Trh téměř jistě čeká zvýšení sazeb Fedu na zasedání 8.–9. 12. (Polymarket 96 %), výnos 10letých dluhopisů vystoupal na 5,06 % a ropa podražila kvůli útokům minami v Hormuzském průlivu. Spotové BTC ETF mají 10 dní odlivů v řadě (asi 4,2 mld. $) po rekordním listopadovém odlivu 6,2 mld. $. V pátek 4. 12. vyjdou listopadová data o zaměstnanosti v USA; šéf Binance se omlouval za hack za 6,3 mld. $ spojovaný se Severní Koreou.",
+  "zdroje": [
+    {"titulek": "CoinDesk: Spot bitcoin ETF outflow streak hits 10 days as price rebound fades (2. 12. 2026)", "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"},
+    {"titulek": "Seoul Economic Daily: U.S. Treasury Yields Climb Across the Board; 10-Year Tops 5% Again (2. 12. 2026)", "url": "https://en.sedaily.com/world/2026/12/02/us-treasury-yields-climb-across-the-board-10-year-tops-5"},
+    {"titulek": "FinScans: TD Securities Forecasts 3 Consecutive Fed Rate Hikes Starting in December (2. 12. 2026)", "url": "https://finscans.com/news/2026/12/02/td-securities-forecasts-3-consecutive-fed-rate-hikes"},
+    {"titulek": "crypto.news: 5 events that could move Bitcoin price and crypto this week (30. 11. 2026)", "url": "https://crypto.news/5-events-that-could-move-bitcoin-price-this-week/"},
+    {"titulek": "EconoTimes: Crypto Fear and Greed Index Records 12 Again on Dec. 2", "url": "https://econotimes.com/Crypto-Fear-and-Greed-Index-Records-12-Again-on-Dec-2-1782386"},
+    {"titulek": "CryptoSlate: Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus", "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/"}
+  ],
+  "votes": [
+    {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.8, "duvod": "Cena za týden ztratila asi 12,5 % a odraz nad 60 tisíc $ se nedokázal udržet, denní trend zůstává dolů. Pod klesajícím trendem BTC nedržím a čekám na jeho obrat."},
+    {"agent": "Makro investor", "signal": "SELL", "jistota": 0.75, "duvod": "Trh s ~96% pravděpodobností čeká zvýšení sazeb Fedu 9. 12., výnos 10letých dluhopisů je nad 5 % a silná data o volných místech i dražší ropa hrají pro další utahování. Likvidita se zpřísňuje a asymetrie ve prospěch rizikových aktiv chybí."},
+    {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.4, "duvod": "Fear & Greed index na 11 ukazuje extrémní strach, což bývá lepší chvíle k nákupu než euforie. BTC ale nemá peněžní toky a pokles může pokračovat, takže ochrana kapitálu má přednost a s nákupem počkám."},
+    {"agent": "Analytik zpráv a politiky", "signal": "SELL", "jistota": 0.65, "duvod": "Desetidenní série odlivů z BTC ETF (~4,2 mld. $), hack Binance za 6,3 mld. $ a odhadované odlivy po vyřazení Strategy z indexů MSCI drží tlak na ceně. Nejbližší katalyzátory – zaměstnanost 4. 12. a Fed 9. 12. – spíš hrozí dalším poklesem."}
+  ]
 }
