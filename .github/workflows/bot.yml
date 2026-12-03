@@ -1,21 +1,23 @@
-# Bot v3 běží nepřetržitě: GitHub ho spouští KAŽDOU HODINU (24/7) na DEMO účtu Alpaca (virtuální peníze).
+# Bot v3 běží NON-STOP: jeden běh trvá ~6 hodin a každou hodinu (v :07) jednou rozhodne.
+# Na konci se sám spustí znovu. Záloha: kdyby se řetěz přerušil, GitHub ho obnoví každých 6 hodin.
 # Zastavení: Actions -> Trading bot (DEMO) -> ⋯ -> Disable workflow.
 name: Trading bot (DEMO)
 
 on:
   schedule:
-    - cron: "7 * * * *"    # každou hodinu v :07 (GitHub může běh o pár minut zpozdit)
-  workflow_dispatch:       # tlačítko "Run workflow" pro ruční spuštění
+    - cron: "7 */6 * * *"  # záloha pro případ přerušení řetězu
+  workflow_dispatch:
 
 permissions:
-  contents: write          # aby mohl uložit deník a STATUS.md
+  contents: write          # ukládání deníku a STATUS.md
+  actions: write           # aby se mohl sám znovu spustit
 
 concurrency: trading-bot   # nikdy dva běhy najednou
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -30,16 +32,27 @@ jobs:
       - name: Kontrola (testy)
         run: python -m unittest discover tests
 
-      - name: Jedna hodina bota na DEMO účtu Alpaca
+      - name: 6 hodin obchodování (rozhodnutí každou hodinu)
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-        run: python run_live.py --broker alpaca
-
-      - name: Uložit deník a přehled
         run: |
           git config user.name "trading-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add results/journal.csv results/live_state.json STATUS.md charts
-          git commit -m "Bot $(date -u '+%F %H:%M')" || exit 0
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase origin main || true
+            python run_live.py --broker alpaca || echo "Běh selhal, zkusím za hodinu znovu"
+            git add results/journal.csv results/live_state.json STATUS.md charts || true
+            git commit -q -m "Bot $(date -u '+%F %H:%M')" || true
+            for t in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            [ "$i" = 6 ] && break
+            now=$(date -u +%s); next=$(( (now / 3600 + 1) * 3600 + 7 * 60 ))
+            [ $(( next - now )) -gt 3600 ] && next=$(( next - 3600 ))
+            echo "Další kontrola v $(date -u -d @$next '+%H:%M') UTC"
+            sleep $(( next - now ))
+          done
+
+      - name: Spustit další kolo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot.yml --ref main -R ${{ github.repository }}

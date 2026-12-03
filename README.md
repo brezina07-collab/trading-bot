@@ -25,7 +25,8 @@ titulky: krypto, Fed, cla, SEC ─┤──► AI RADA 4 agentů ──► skór
 - **Stav bota** najdeš kdykoli v souboru **STATUS.md** (otevřeš ho na GitHubu i z mobilu).
 - **AI rada** se aktualizuje jednou denně ve 0:45 (naplánovaná úloha v Claude) a platí 26 hodin. Může zablokovat nový nákup, nikdy nenutí koupit.
 - **Kill-switch:** když účet klesne o 20 % pod maximum, bot prodá a dál nenakupuje. Odblokování: v `results/live_state.json` přepiš `"halted": true` na `false`.
-- **Zastavení bota:** Actions → Trading bot (DEMO) → ⋯ → Disable workflow.
+- **Zastavení bota:** Actions → Trading bot (DEMO) → ⋯ → Disable workflow, a u běžícího běhu Cancel workflow.
+- **Nepřetržitý běh:** jeden běh trvá ~6 h (kontrola každou hodinu v :07) a na konci se sám spustí znovu; záloha přes plán každých 6 h.
 
 ### Proč se nekupuje a neprodává častěji
 Hodinový test 2024–2026 (poplatek 0,25 %): „jen denní trend“ +32,5 %, varianta s hodinovým načasováním vstupů a stop-lossy +19,7 %, koupit a držet +43,9 % (ale propad −55,8 %). Častější obchody přinesly víc poplatků a falešných signálů, proto bot hlídá trh každou hodinu, ale obchoduje jen při skutečné změně trendu.

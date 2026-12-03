@@ -109,8 +109,9 @@ def write_status(s, market, action, why, equity, qty, price, council_votes):
     else:
         lines.append("Zatím žádný obchod.")
     lines += ["", "## Jak bota zastavit",
-              "GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**. "
-              "Zapnutí stejně přes **Enable workflow**."]
+              "GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**, "
+              "a pak u právě běžícího běhu (žlutý kroužek) klikni **Cancel workflow**. "
+              "Zapnutí: **Enable workflow** a **Run workflow**."]
     open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 
