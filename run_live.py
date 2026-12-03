@@ -121,7 +121,8 @@ def make_charts(h: pd.DataFrame, start_equity: float):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     import matplotlib.dates as mdates
-    os.makedirs("charts", exist_ok=True)
+    out = os.path.join(os.path.dirname(STATUS) or ".", "charts")     # vedle STATUS.md (v testech do dočasné složky)
+    os.makedirs(out, exist_ok=True)
     j = pd.read_csv(JOURNAL, parse_dates=["cas_utc"]) if os.path.exists(JOURNAL) else pd.DataFrame()
     if len(j):
         j["cas_utc"] = j["cas_utc"].dt.tz_localize(None) if j["cas_utc"].dt.tz is not None else j["cas_utc"]
@@ -144,7 +145,7 @@ def make_charts(h: pd.DataFrame, start_equity: float):
     ax.grid(alpha=0.25)
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m."))
     fig.tight_layout()
-    fig.savefig("charts/cena.png")
+    fig.savefig(os.path.join(out, "cena.png"))
     plt.close(fig)
 
     # 2) vývoj účtu
@@ -158,7 +159,7 @@ def make_charts(h: pd.DataFrame, start_equity: float):
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m. %H:%M"))
     fig.autofmt_xdate()
     fig.tight_layout()
-    fig.savefig("charts/ucet.png")
+    fig.savefig(os.path.join(out, "ucet.png"))
     plt.close(fig)
 
 
