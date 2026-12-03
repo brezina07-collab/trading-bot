@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-03 11:19 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-03 22:15 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 52,804 $ |
+| Cena BTC | 53,660 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -30,4 +30,4 @@ _Aktualizováno: 2026-12-03 11:19 UTC · bot běží každou hodinu_
 Zatím žádný obchod.
 
 ## Jak bota zastavit
-GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**. Zapnutí stejně přes **Enable workflow**.
+GitHub → **Actions** → vlevo **Trading bot (DEMO)** → vpravo nahoře **⋯** → **Disable workflow**, a pak u právě běžícího běhu (žlutý kroužek) klikni **Cancel workflow**. Zapnutí: **Enable workflow** a **Run workflow**.
