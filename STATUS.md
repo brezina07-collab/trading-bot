@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-03 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-04 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 53,629 $ |
+| Cena BTC | 52,754 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -21,10 +21,10 @@ _Aktualizováno: 2026-12-03 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Cena za týden ztratila asi 12,5 % a odraz nad 60 tisíc $ se nedokázal udržet, denní trend zůstává dolů. Pod klesajícím trendem BTC nedržím a čekám na jeho obrat. |
-| Makro investor | SELL | 0.8 | Trh s ~96% pravděpodobností čeká zvýšení sazeb Fedu 9. 12., výnos 10letých dluhopisů je nad 5 % a silná data o volných místech i dražší ropa hrají pro další utahování. Likvidita se zpřísňuje a asymetrie ve prospěch rizikových aktiv chybí. |
-| Hodnotový skeptik | HOLD | 0.4 | Fear & Greed index na 11 ukazuje extrémní strach, což bývá lepší chvíle k nákupu než euforie. BTC ale nemá peněžní toky a pokles může pokračovat, takže ochrana kapitálu má přednost a s nákupem počkám. |
-| Analytik zpráv a politiky | SELL | 0.7 | Desetidenní série odlivů z BTC ETF (~4,2 mld. $), hack Binance za 6,3 mld. $ a odhadované odlivy po vyřazení Strategy z indexů MSCI drží tlak na ceně. Nejbližší katalyzátory – zaměstnanost 4. 12. a Fed 9. 12. – spíš hrozí dalším poklesem. |
+| Trendový obchodník | SELL | 0.8 | Cena prorazila listopadové dvouleté minimum kolem 55 tisíc $ a spadla na nejnižší úroveň od srpna 2024, odraz na ~53,6 tisíce $ je zatím slabý. Denní trend je jasně dolů, takže BTC nedržím a čekám na obrat. |
+| Makro investor | SELL | 0.8 | Trh s ~91–94% pravděpodobností čeká zvýšení sazeb Fedu 9. 12. a žádosti o podporu v nezaměstnanosti na minimu od roku 1969 ukazují přehřátý trh práce, který utahování podporuje. Likvidita se zpřísňuje, výraznou asymetrii ve prospěch BTC nevidím. |
+| Hodnotový skeptik | HOLD | 0.4 | Fear & Greed na 13 a likvidace přes 2,5 mld. $ ukazují paniku, kdy se obvykle vyplácí být spíš chamtivý. BTC ale nemá peněžní toky a nová nejistota kolem kvantové kryptografie zvyšuje riziko trvalé ztráty, proto zatím nekupuji. |
+| Analytik zpráv a politiky | SELL | 0.7 | Varování NSA ohledně postkvantové kryptografie spustilo výprodej a jeho dopady na sentiment mohou přetrvat, i když úřady i Binance uvádějí, že praktický útok neexistuje; zákon CLARITY navíc v Senátu uvízl. Jediný pozitivní signál je první příliv do BTC ETF (190 mil. $) po deseti dnech odlivů, před d |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
