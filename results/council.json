@@ -1,16 +1,52 @@
-{"created_utc": "2026-12-04T23:46:49Z",
- "souhrn": "BTC pokračuje v prudkém propadu: 4. 12. prorazil 50 tisíc $ a večer (UTC) klesl pod 45 tisíc $, poprvé od února 2024; za týden je zhruba o 20 % níž a má za sebou devátý týdenní pokles v řadě. Výprodej táhnou obavy z kvantových počítačů a AI ohrožujících kryptografii BTC, globální výprodej technologických akcií po zprávě o slabších tržbách OpenAI a silný dolar. Fear & Greed (CMC) spadl na 4, nejníž za více než tři roky, a implikovaná volatilita (DVOL) se zdvojnásobila na ~96. Listopadová zaměstnanost nečekaně klesla o 6 tisíc a výnosy dluhopisů spadly, trh ale podle zpráv stále čeká zvýšení sazeb Fedu o 0,25 b. příští týden. Spotové BTC ETF ztratily 3. 12. přes 700 mil. $ a zákon CLARITY zůstává v Senátu zablokovaný.",
- "zdroje": [
-  {"titulek": "CoinDesk: Live updates – No bottom in sight as bitcoin falls below $50,000, then $49,000 (4. 12. 2026)", "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"},
-  {"titulek": "TASS: Bitcoin value drops below $45,000 first time since February 2024 (5. 12. 2026)", "url": "https://tass.com/economy/2230001"},
-  {"titulek": "Bloomingbit: Bitcoin Falls Below $46,000 as Quantum Fears Trigger Selloff", "url": "https://en.bloomingbit.io/feed/news/125947"},
-  {"titulek": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields", "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"},
-  {"titulek": "Bitcoin ETFs Lose $716M as IBIT, FBTC ETFs Lead Fresh Exodus", "url": "https://urgent.news/2026/12/04/bitcoin-etfs-lose-716m-as-ibit-fbtc-etfs-lead-fresh-exodus-where-are"},
-  {"titulek": "The Block: Ripple's Alderoty – crypto recalibrates Washington strategy (2. 12. 2026)", "url": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554"}
- ],
- "votes": [
-  {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.9, "duvod": "Cena během dne propadla z ~51 tisíc $ pod 45 tisíc $ na nejnižší úroveň od února 2024 a devátý týden v řadě klesá, hluboko pod 200denním průměrem. Trend je jednoznačně dolů, BTC nedržím a na obrat čekám."},
-  {"agent": "Makro investor", "signal": "SELL", "jistota": 0.7, "duvod": "Slabá listopadová zaměstnanost (−6 tisíc) snížila výnosy, ale trh podle zpráv dál čeká zvýšení sazeb Fedu příští týden a silný dolar spolu s výprodejem AI akcií likviditu nepodporuje. Asymetrie ve prospěch BTC zatím chybí, přestože slabší trh práce může časem přinést obrat Fedu."},
-  {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.4, "duvod": "Fear & Greed na 4 je extrémní strach, kdy se historicky vyplatí být chamtivý. Jenže BTC nemá peněžní toky a obavy z kvantového ohrožení kryptografie zvyšují riziko trvalé ztráty, takže do padajícího nože nekupuji."},
-  {"agent": "Analytik zpráv a politiky", "signal": "SELL", "jistota": 0.75, "duvod": "Kvantové obavy, odliv ~716 mil. $ z BTC ETF za jediný den, Standard Chartered snižující cíl a Metaplanet zvažující prodej BTC drží titulky negativní; CLARITY Act stojí v Senátu. Zasedání Fedu příští týden je další riziko volatility."}
- ]}
+{
+  "created_utc": "2026-12-05T23:51:39Z",
+  "souhrn": "Bitcoin má za sebou nejhorší týden od krachu FTX: z ~59 950 $ (neděle) spadl až na ~40 900 $ a v sobotu večer se obchodoval kolem 42 800 $, tedy zhruba −28 % za týden a ~−50 % za měsíc. Výprodej spustily obavy z kvantových/AI hrozeb pro kryptografii (varování NSA), likvidace ~3,6 mld. $ za 24 h a odliv z BTC ETF (čtvrtek −715,6 mil. $, pátek −535,7 mil. $). Metaplanet zrušil cíl 100 000 BTC a může prodat ~15 % zásob, Standard Chartered snížil cenové cíle. Index strachu a chamtivosti je v extrémním strachu (6 v pátek, 9 v sobotu). Příští týden: Fed 9. 12. podle trhu s vysokou pravděpodobností zvýší sazby o 0,25 b. i přes ztrátu 6 000 pracovních míst v listopadu, 10. 12. vychází listopadová inflace CPI.",
+  "zdroje": [
+    {
+      "titulek": "TheStreet: Bitcoin crashes below $44,000 in worst week since FTX",
+      "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx"
+    },
+    {
+      "titulek": "CoinStats: Metaplanet scraps its 100,000 BTC goal as bitcoin price steadies at $44,600",
+      "url": "https://coinstats.app/news/7f9dff9a1c2e615495652c2fe5171db221ddc97b00d6199a644a41bf2d0a594e_Metaplanet-scraps-its-100000-BTC-goal-as-bitcoin-price-steadies-at-44600-above-the-41666-low/"
+    },
+    {
+      "titulek": "Yahoo Finance: Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
+    },
+    {
+      "titulek": "PreMarket Daily: Can the Fed still hike after a 6,000-job loss in November?",
+      "url": "https://premarketdaily.com/2026/12/05/can-the-fed-still-hike-after-a-6000-job-loss-in-november/"
+    },
+    {
+      "titulek": "TFTC: Bitcoin ETF Flows December 2026",
+      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    }
+  ],
+  "votes": [
+    {
+      "agent": "Trendový obchodník",
+      "signal": "SELL",
+      "jistota": 0.9,
+      "duvod": "Cena spadla za týden zhruba o 28 % na ~42 800 $, nejníž od ledna 2024, a je hluboko pod 200denním průměrem i pod realizovanou cenou ~52 900 $. Trend je jednoznačně dolů, BTC nedržím a čekám na potvrzený obrat."
+    },
+    {
+      "agent": "Makro investor",
+      "signal": "SELL",
+      "jistota": 0.65,
+      "duvod": "Trh čeká 9. 12. zvýšení sazeb Fedu na 4,00–4,25 % navzdory listopadové ztrátě 6 000 pracovních míst a výnosy dvouletek jsou kolem 4,9 %, což likviditě pro riziková aktiva nepomáhá. Slabý trh práce může časem přinést obrat Fedu, ale před rozhodnutím Fedu a CPI 10. 12. asymetrie pro BTC chybí."
+    },
+    {
+      "agent": "Hodnotový skeptik",
+      "signal": "HOLD",
+      "jistota": 0.4,
+      "duvod": "Index strachu 6–9 je extrémní strach, kdy se historicky vyplácí být chamtivý. Jenže BTC nemá peněžní toky, kvantová hrozba je nová fundamentální nejistota a firmy jako Metaplanet připouštějí prodeje, takže do padajícího nože nekupuji."
+    },
+    {
+      "agent": "Analytik zpráv a politiky",
+      "signal": "SELL",
+      "jistota": 0.75,
+      "duvod": "Titulky jsou negativní: varování NSA ohledně kvantové/AI hrozby, odliv z BTC ETF přes 1,2 mld. $ za dva dny, likvidace 3,6 mld. $ a Metaplanet připouštějící prodej ~6 600 BTC. Rozhodnutí Fedu 9. 12. a CPI 10. 12. jsou další zdroje volatility."
+    }
+  ]
+}
