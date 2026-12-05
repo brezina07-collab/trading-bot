@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-04 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-05 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 45,940 $ |
+| Cena BTC | 45,445 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-04 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Cena prorazila listopadové dvouleté minimum kolem 55 tisíc $ a spadla na nejnižší úroveň od srpna 2024, odraz na ~53,6 tisíce $ je zatím slabý. Denní trend je jasně dolů, takže BTC nedržím a čekám na obrat. |
-| Makro investor | SELL | 0.8 | Trh s ~91–94% pravděpodobností čeká zvýšení sazeb Fedu 9. 12. a žádosti o podporu v nezaměstnanosti na minimu od roku 1969 ukazují přehřátý trh práce, který utahování podporuje. Likvidita se zpřísňuje, výraznou asymetrii ve prospěch BTC nevidím. |
-| Hodnotový skeptik | HOLD | 0.4 | Fear & Greed na 13 a likvidace přes 2,5 mld. $ ukazují paniku, kdy se obvykle vyplácí být spíš chamtivý. BTC ale nemá peněžní toky a nová nejistota kolem kvantové kryptografie zvyšuje riziko trvalé ztráty, proto zatím nekupuji. |
-| Analytik zpráv a politiky | SELL | 0.7 | Varování NSA ohledně postkvantové kryptografie spustilo výprodej a jeho dopady na sentiment mohou přetrvat, i když úřady i Binance uvádějí, že praktický útok neexistuje; zákon CLARITY navíc v Senátu uvízl. Jediný pozitivní signál je první příliv do BTC ETF (190 mil. $) po deseti dnech odlivů, před d |
+| Trendový obchodník | SELL | 0.9 | Cena během dne propadla z ~51 tisíc $ pod 45 tisíc $ na nejnižší úroveň od února 2024 a devátý týden v řadě klesá, hluboko pod 200denním průměrem. Trend je jednoznačně dolů, BTC nedržím a na obrat čekám. |
+| Makro investor | SELL | 0.7 | Slabá listopadová zaměstnanost (−6 tisíc) snížila výnosy, ale trh podle zpráv dál čeká zvýšení sazeb Fedu příští týden a silný dolar spolu s výprodejem AI akcií likviditu nepodporuje. Asymetrie ve prospěch BTC zatím chybí, přestože slabší trh práce může časem přinést obrat Fedu. |
+| Hodnotový skeptik | HOLD | 0.4 | Fear & Greed na 4 je extrémní strach, kdy se historicky vyplatí být chamtivý. Jenže BTC nemá peněžní toky a obavy z kvantového ohrožení kryptografie zvyšují riziko trvalé ztráty, takže do padajícího nože nekupuji. |
+| Analytik zpráv a politiky | SELL | 0.8 | Kvantové obavy, odliv ~716 mil. $ z BTC ETF za jediný den, Standard Chartered snižující cíl a Metaplanet zvažující prodej BTC drží titulky negativní; CLARITY Act stojí v Senátu. Zasedání Fedu příští týden je další riziko volatility. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
