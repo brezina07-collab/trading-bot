@@ -1,52 +1,64 @@
 {
-  "created_utc": "2026-12-05T23:51:39Z",
-  "souhrn": "Bitcoin má za sebou nejhorší týden od krachu FTX: z ~59 950 $ (neděle) spadl až na ~40 900 $ a v sobotu večer se obchodoval kolem 42 800 $, tedy zhruba −28 % za týden a ~−50 % za měsíc. Výprodej spustily obavy z kvantových/AI hrozeb pro kryptografii (varování NSA), likvidace ~3,6 mld. $ za 24 h a odliv z BTC ETF (čtvrtek −715,6 mil. $, pátek −535,7 mil. $). Metaplanet zrušil cíl 100 000 BTC a může prodat ~15 % zásob, Standard Chartered snížil cenové cíle. Index strachu a chamtivosti je v extrémním strachu (6 v pátek, 9 v sobotu). Příští týden: Fed 9. 12. podle trhu s vysokou pravděpodobností zvýší sazby o 0,25 b. i přes ztrátu 6 000 pracovních míst v listopadu, 10. 12. vychází listopadová inflace CPI.",
+  "created_utc": "2026-12-06T23:46:48Z",
+  "souhrn": "Bitcoin se po nejhorším týdnu roku 2026 (dno ~40 900 $ v sobotu) v neděli odrazil nad 47 000 $ a v noci na pondělí se obchodoval kolem 45 800 $; za týden je stále zhruba o 22–27 % níž a trh je v extrémním strachu. Odraz podpořilo společné prohlášení Anthropicu a OpenAI, že odhalené kryptografické slabiny nepředstavují okamžitou hrozbu, což zmírnilo obavy po varování NSA ohledně kvantové bezpečnosti. Spotové BTC ETF v USA ale za týden do 4. 12. ztratily 1,8 mld. $ (z toho IBIT 1,54 mld. $). Fed má 9. 12. podle trhu (FedWatch 94 %) zvýšit sazby na 4,00–4,25 % navzdory listopadovému úbytku 6 000 pracovních míst, 10. 12. vychází listopadová CPI. V regulaci CFTC dokončila pravidlo pro predikční trhy a Senát v pondělí hlasuje o nominantech do SEC a CFTC, což má na BTC jen nepřímý vliv.",
   "zdroje": [
     {
-      "titulek": "TheStreet: Bitcoin crashes below $44,000 in worst week since FTX",
-      "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx"
+      "titulek": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound (Bitcoin.com, 6. 12.)",
+      "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
     },
     {
-      "titulek": "CoinStats: Metaplanet scraps its 100,000 BTC goal as bitcoin price steadies at $44,600",
-      "url": "https://coinstats.app/news/7f9dff9a1c2e615495652c2fe5171db221ddc97b00d6199a644a41bf2d0a594e_Metaplanet-scraps-its-100000-BTC-goal-as-bitcoin-price-steadies-at-44600-above-the-41666-low/"
+      "titulek": "Bitcoin Rebounds to $47,246 Following Joint Anthropic and OpenAI Statement (FinScans, 6. 12.)",
+      "url": "https://finscans.com/news/2026/12/06/bitcoin-rebounds-to-47246-following-joint-anthropic-and"
     },
     {
-      "titulek": "Yahoo Finance: Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
+      "titulek": "Why is Bitcoin price down today? (crypto.news, 6. 12.)",
+      "url": "https://crypto.news/why-is-bitcoin-price-down-today-5"
     },
     {
-      "titulek": "PreMarket Daily: Can the Fed still hike after a 6,000-job loss in November?",
-      "url": "https://premarketdaily.com/2026/12/05/can-the-fed-still-hike-after-a-6000-job-loss-in-november/"
+      "titulek": "Bitcoin ETFs Bleed $1.8B as BlackRock Outflows Dominate (6. 12.)",
+      "url": "https://bitcoinworld.co.in/bitcoin-etf-outflows-1-8b-blackrock/"
     },
     {
-      "titulek": "TFTC: Bitcoin ETF Flows December 2026",
+      "titulek": "Bitcoin ETF Flows December 2026 (TFTC)",
       "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    },
+    {
+      "titulek": "Fed rate hike next week: what is expected on December 9 (Freekonomist, 6. 12.)",
+      "url": "https://freekonomist.com/en/news/fed-rate-hike-december-9-preview-2026-12-06/"
+    },
+    {
+      "titulek": "Fed Decision, CPI and G20 Put Markets on Edge (TickerSpark, 6. 12.)",
+      "url": "https://tickerspark.ai/market/fed-decision-cpi-and-g20-put-markets-on-edge-1796575566343"
+    },
+    {
+      "titulek": "CFTC Finalizes Prediction Market Rule as Senate Advances Agency Nominees (FinScans, 4. 12.)",
+      "url": "https://finscans.com/news/2026/12/04/cftc-finalizes-prediction-market-rule-as-senate-advances"
     }
   ],
   "votes": [
     {
       "agent": "Trendový obchodník",
       "signal": "SELL",
-      "jistota": 0.9,
-      "duvod": "Cena spadla za týden zhruba o 28 % na ~42 800 $, nejníž od ledna 2024, a je hluboko pod 200denním průměrem i pod realizovanou cenou ~52 900 $. Trend je jednoznačně dolů, BTC nedržím a čekám na potvrzený obrat."
+      "jistota": 0.8,
+      "duvod": "Odraz z ~40 900 $ na ~46 000 $ je zatím jen protipohyb v medvědím trendu: cena je za týden zhruba o čtvrtinu níž a hluboko pod 200denním průměrem, denní trend bota je stále dolů. Dokud se trend nepotvrdí nahoru, BTC nedržím."
     },
     {
       "agent": "Makro investor",
       "signal": "SELL",
       "jistota": 0.65,
-      "duvod": "Trh čeká 9. 12. zvýšení sazeb Fedu na 4,00–4,25 % navzdory listopadové ztrátě 6 000 pracovních míst a výnosy dvouletek jsou kolem 4,9 %, což likviditě pro riziková aktiva nepomáhá. Slabý trh práce může časem přinést obrat Fedu, ale před rozhodnutím Fedu a CPI 10. 12. asymetrie pro BTC chybí."
+      "duvod": "Fed 9. 12. s 94% pravděpodobností zvýší sazby na 4,00–4,25 % a CPI 10. 12. může přinést další překvapení, takže likvidita se utahuje. Slabý trh práce (−6 000 míst) je možný budoucí obrat, ale asymetrie ve prospěch BTC zatím chybí."
     },
     {
       "agent": "Hodnotový skeptik",
       "signal": "HOLD",
       "jistota": 0.4,
-      "duvod": "Index strachu 6–9 je extrémní strach, kdy se historicky vyplácí být chamtivý. Jenže BTC nemá peněžní toky, kvantová hrozba je nová fundamentální nejistota a firmy jako Metaplanet připouštějí prodeje, takže do padajícího nože nekupuji."
+      "duvod": "Trh je v extrémním strachu a BTC je téměř o polovinu níž od začátku roku, což je chvíle, kdy se obvykle vyplácí odvaha. BTC ale nemá peněžní toky a kvantová nejistota úplně nezmizela, takže zatím jen pozoruji a nekupuji."
     },
     {
       "agent": "Analytik zpráv a politiky",
       "signal": "SELL",
-      "jistota": 0.75,
-      "duvod": "Titulky jsou negativní: varování NSA ohledně kvantové/AI hrozby, odliv z BTC ETF přes 1,2 mld. $ za dva dny, likvidace 3,6 mld. $ a Metaplanet připouštějící prodej ~6 600 BTC. Rozhodnutí Fedu 9. 12. a CPI 10. 12. jsou další zdroje volatility."
+      "jistota": 0.55,
+      "duvod": "Uklidňující prohlášení Anthropicu a OpenAI ke kryptografickým slabinám zmírnilo paniku, ale odliv z BTC ETF (−1,8 mld. $ za týden) a jestřábí Fed s CPI tento týden drží rizika na straně poklesu. Regulační zprávy (CFTC, nominace v Senátu) mají jen nepřímý dopad."
     }
   ]
 }
