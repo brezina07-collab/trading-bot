@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-06 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-07 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 45,776 $ |
+| Cena BTC | 46,392 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-06 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.9 | Cena spadla za týden zhruba o 28 % na ~42 800 $, nejníž od ledna 2024, a je hluboko pod 200denním průměrem i pod realizovanou cenou ~52 900 $. Trend je jednoznačně dolů, BTC nedržím a čekám na potvrzený obrat. |
-| Makro investor | SELL | 0.7 | Trh čeká 9. 12. zvýšení sazeb Fedu na 4,00–4,25 % navzdory listopadové ztrátě 6 000 pracovních míst a výnosy dvouletek jsou kolem 4,9 %, což likviditě pro riziková aktiva nepomáhá. Slabý trh práce může časem přinést obrat Fedu, ale před rozhodnutím Fedu a CPI 10. 12. asymetrie pro BTC chybí. |
-| Hodnotový skeptik | HOLD | 0.4 | Index strachu 6–9 je extrémní strach, kdy se historicky vyplácí být chamtivý. Jenže BTC nemá peněžní toky, kvantová hrozba je nová fundamentální nejistota a firmy jako Metaplanet připouštějí prodeje, takže do padajícího nože nekupuji. |
-| Analytik zpráv a politiky | SELL | 0.8 | Titulky jsou negativní: varování NSA ohledně kvantové/AI hrozby, odliv z BTC ETF přes 1,2 mld. $ za dva dny, likvidace 3,6 mld. $ a Metaplanet připouštějící prodej ~6 600 BTC. Rozhodnutí Fedu 9. 12. a CPI 10. 12. jsou další zdroje volatility. |
+| Trendový obchodník | SELL | 0.8 | Odraz z ~40 900 $ na ~46 000 $ je zatím jen protipohyb v medvědím trendu: cena je za týden zhruba o čtvrtinu níž a hluboko pod 200denním průměrem, denní trend bota je stále dolů. Dokud se trend nepotvrdí nahoru, BTC nedržím. |
+| Makro investor | SELL | 0.7 | Fed 9. 12. s 94% pravděpodobností zvýší sazby na 4,00–4,25 % a CPI 10. 12. může přinést další překvapení, takže likvidita se utahuje. Slabý trh práce (−6 000 míst) je možný budoucí obrat, ale asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.4 | Trh je v extrémním strachu a BTC je téměř o polovinu níž od začátku roku, což je chvíle, kdy se obvykle vyplácí odvaha. BTC ale nemá peněžní toky a kvantová nejistota úplně nezmizela, takže zatím jen pozoruji a nekupuji. |
+| Analytik zpráv a politiky | SELL | 0.6 | Uklidňující prohlášení Anthropicu a OpenAI ke kryptografickým slabinám zmírnilo paniku, ale odliv z BTC ETF (−1,8 mld. $ za týden) a jestřábí Fed s CPI tento týden drží rizika na straně poklesu. Regulační zprávy (CFTC, nominace v Senátu) mají jen nepřímý dopad. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
