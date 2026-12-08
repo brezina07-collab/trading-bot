@@ -1,30 +1,34 @@
 {
-  "created_utc": "2026-12-07T23:51:56Z",
-  "souhrn": "Bitcoin se po víkendovém dnu kolem 40 800–40 950 $ (nejníž od ledna 2024) v pondělí 7. 12. odrazil ke 47 600–48 300 $; za minulý týden ale ztratil zhruba 23 % a šlo o devátý týdenní pokles v řadě. Odraz podle CoinDesku táhlo hlavně uzavírání shortů (záporný funding, likvidace ~598 mil. $) a zmírnění obav z kryptografických slabin po prohlášení Anthropicu a OpenAI, zatímco index strachu a chamtivosti zůstává v extrémním strachu (CMC 4, alternative.me 6). Spotové BTC ETF v USA ztratily za týden do 4. 12. zhruba 1,8 mld. $ a za prosinec zatím ~1,4 mld. $. Fed 9. 12. podle futures s ~95% pravděpodobností zvýší sazby o 0,25 b. na 4,00–4,25 % navzdory listopadovému úbytku 6 000 míst, 10. 12. vychází listopadová CPI. Senát podle CoinDesku potvrdil nové komisaře SEC a CFTC; o clech, MiCA ani hacku burzy jsme v posledních 48 h nic podstatného nenašli.",
+  "created_utc": "2026-12-08T23:47:07Z",
+  "souhrn": "Bitcoin se drží kolem 47 000–47 800 $ (24 h zhruba beze změny, za 7 dní asi −20 %) po víkendovém dnu u ~40 900 $, nejníž od ledna 2024; index strachu a chamtivosti je v extrémním strachu (CMC 3–4, alternative.me 7). Fed ve středu 9. 12. v 19:00 UTC podle futures s ~95% pravděpodobností zvedne sazby o 0,25 b. na 4,00–4,25 % a ve čtvrtek 10. 12. vyjde listopadová inflace CPI; dolarový index minulý týden vystoupal na 105,1 a USA s Japonskem slíbily spolupráci kvůli slabému jenu. Spotové BTC ETF v pondělí 7. 12. přilákaly 214 mil. $ (první příliv po několika dnech odlivů), prosinec je ale stále asi −1,2 mld. $ a IBIT od BlackRocku dál ztrácí. Evropská komise navrhla v 22. sankčním balíčku proti Rusku zákaz transakcí s burzou KuCoin a Strategy přikoupila 500 BTC, přičemž její pozice je ve ztrátě.",
   "zdroje": [
     {
-      "titulek": "Bitcoin rebounds from lowest since 2024 as encryption fears ease before FOMC decision (CoinDesk, 7. 12.)",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+      "titulek": "CryptoTicker: Fed meeting begins – Bitcoin price slips before rate call (8. 12. 2026)",
+      "url": "https://cryptoticker.io/en/fed-meeting-begins-bitcoin-price-slips-to-47000"
     },
     {
-      "titulek": "Crypto market December 7, 2026: Bitcoin at $48,300 after AI all-clear, Fed week ahead (CryptoTicker)",
-      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+      "titulek": "The Company Chronicle: Crypto prices today, December 8, 2026",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026"
     },
     {
-      "titulek": "Bitcoin Faces Fed Decision, CPI Data and Nvidia Hearing This Week (The Currency Analytics, 7. 12.)",
-      "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-fed-cpi-nvidia-hearing-week-december-2026-312856"
+      "titulek": "Coinpaper: Bitcoin ETFs see $214 million rebound, but BlackRock investors keep selling",
+      "url": "https://coinpaper.com/40061/bitcoin-et-fs-see-214-million-rebound-but-black-rock-investors-keep-selling"
     },
     {
-      "titulek": "Bitcoin Holds Near $47,800 as Fed Week Meets $1.8 Billion in Weekly ETF Outflows (The Library, 7. 12.)",
-      "url": "https://thelibraryestate.com/cryptocurrency-markets-north-american-session-report-bitcoin-holds-near-47800-as-a-position-closing-bounce-meets-fed-week-and-1-8-billion-in-weekly-etf-outflows-dec-7-2026/"
+      "titulek": "KuCoin/CoinDesk: Bitcoin holds steady amid ETF inflows and lingering market fear",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-holds-steady-amid-etf-inflows-and-lingering-market-fear"
     },
     {
-      "titulek": "December 2026 Fed meeting dates and hike odds (Regards of Wall Street, aktualizace 5. 12.)",
-      "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+      "titulek": "Political.org: Federal Reserve poised to raise interest rates a quarter point Wednesday",
+      "url": "https://political.org/2026/12/08/federal-reserve-poised-to-raise-interest-rates-a-quarter-point-wednesday-as-inflation-stays-well-above-target/"
     },
     {
-      "titulek": "Bitcoin ETF Flows – December 2026 (TFTC)",
-      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+      "titulek": "Digital Today: Bitcoin rebound fails to calm nerves as ETF outflows and rate worries mount",
+      "url": "https://www.digitaltoday.co.kr/en/view/136381/bitcoin-rebound-fails-to-calm-nerves-as-etf-outflows-and-rate-worries-mount"
+    },
+    {
+      "titulek": "GV Wire (Reuters): Bitcoin tumbles on security fears, US-Japan pledge yen cooperation",
+      "url": "https://gvwire.com/2026/12/03/bitcoin-tumbles-on-security-fears-us-japan-pledge-yen-cooperation/"
     }
   ],
   "votes": [
@@ -32,25 +36,25 @@
       "agent": "Trendový obchodník",
       "signal": "SELL",
       "jistota": 0.8,
-      "duvod": "Odraz na ~47 700 $ přišel po týdenním propadu o ~23 % a devátém týdenním poklesu v řadě, cena je u dvouletých minim a denní trend bota je stále dolů. Short-covering bounce není potvrzený obrat trendu, takže BTC nedržím."
+      "duvod": "Cena ~47 500 $ je hluboko pod 200denním EMA (~72 400 $) i 50denním EMA (~65 000 $), RSI 24 a za týden −20 %, denní trend bota je dolů. Odraz z ~40 900 $ zatím neprorazil rezistenci 50 000 $, takže BTC nedržím."
     },
     {
       "agent": "Makro investor",
       "signal": "SELL",
-      "jistota": 0.65,
-      "duvod": "Fed 9. 12. s ~95% pravděpodobností zvedá sazby na 4,00–4,25 % a jádrová PCE je 3,3 %, takže likvidita se dál utahuje a CPI 10. 12. může přidat jestřábí překvapení. Slabý trh práce (−6 000 míst) je možný budoucí obrat, ale výrazná asymetrie ve prospěch BTC zatím chybí."
+      "jistota": 0.7,
+      "duvod": "Fed zítra s ~95% pravděpodobností zvedá sazby na 4,00–4,25 % při jádrové PCE 3,3 % a silný dolar (DXY 105,1) dál utahuje likviditu; čtvrteční CPI může přidat jestřábí překvapení. Slabá zaměstnanost (−6 000 míst) je možný budoucí obrat, ale asymetrie zatím chybí."
     },
     {
       "agent": "Hodnotový skeptik",
       "signal": "HOLD",
       "jistota": 0.4,
-      "duvod": "Index strachu je na 4–6, tedy extrémní strach, kdy se odvaha obvykle vyplácí, a BTC je ~62 % pod rekordem. Bitcoin ale nemá peněžní toky a ETF investoři dál odcházejí, takže nejdřív chráním kapitál a jen pozoruji."
+      "duvod": "Index strachu na rekordních minimech a BTC ~60 % pod vrcholem bývají obdobím, kdy se odvaha vyplácí, a Strategy dál nakupuje. Bitcoin ale nemá peněžní toky a ETF jsou v prosinci stále v odlivu, takže nejdřív chráním kapitál a jen pozoruji."
     },
     {
       "agent": "Analytik zpráv a politiky",
       "signal": "SELL",
       "jistota": 0.55,
-      "duvod": "Prohlášení AI firem zmírnilo paniku z kryptografických slabin, ale odliv z BTC ETF (~1,8 mld. $ za týden) a týden s Fedem, CPI a slyšením Nvidie drží rizika na straně poklesu. Potvrzení komisařů SEC a CFTC má na cenu jen nepřímý vliv."
+      "duvod": "Pondělní příliv 214 mil. $ do ETF je pozitivní, ale IBIT dál ztrácí, EU navrhuje zákaz transakcí s KuCoinem a týden s Fedem a CPI drží rizika na straně poklesu. Obavy z kryptografických slabin se zmírnily, ne však zcela."
     }
   ]
 }
