@@ -1,6 +1,6 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-08 12:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-08 12:08 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
