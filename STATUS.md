@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-09 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-10 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 50,367 $ |
+| Cena BTC | 50,429 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-09 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Cena ~47 500 $ je hluboko pod 200denním EMA (~72 400 $) i 50denním EMA (~65 000 $), RSI 24 a za týden −20 %, denní trend bota je dolů. Odraz z ~40 900 $ zatím neprorazil rezistenci 50 000 $, takže BTC nedržím. |
-| Makro investor | SELL | 0.7 | Fed zítra s ~95% pravděpodobností zvedá sazby na 4,00–4,25 % při jádrové PCE 3,3 % a silný dolar (DXY 105,1) dál utahuje likviditu; čtvrteční CPI může přidat jestřábí překvapení. Slabá zaměstnanost (−6 000 míst) je možný budoucí obrat, ale asymetrie zatím chybí. |
-| Hodnotový skeptik | HOLD | 0.4 | Index strachu na rekordních minimech a BTC ~60 % pod vrcholem bývají obdobím, kdy se odvaha vyplácí, a Strategy dál nakupuje. Bitcoin ale nemá peněžní toky a ETF jsou v prosinci stále v odlivu, takže nejdřív chráním kapitál a jen pozoruji. |
-| Analytik zpráv a politiky | SELL | 0.6 | Pondělní příliv 214 mil. $ do ETF je pozitivní, ale IBIT dál ztrácí, EU navrhuje zákaz transakcí s KuCoinem a týden s Fedem a CPI drží rizika na straně poklesu. Obavy z kryptografických slabin se zmírnily, ne však zcela. |
+| Trendový obchodník | SELL | 0.7 | Odraz z ~43 000 $ na ~50 000 $ (+9 % za 5 dní) je zatím jen protitrendový pohyb: cena je hluboko pod 50denním průměrem (~67 000 $) i 200denním průměrem a denní trend bota je dolů. Hranici 50 000 $ cena po Fedu znovu ztratila, takže BTC nedržím, dokud trend neotočí. |
+| Makro investor | SELL | 0.7 | Fed zvýšil sazby na 4,00–4,25 % a projekce pro rok 2027 ukazují další dvě zvýšení, zatímco desetiletý výnos je kolem 5 %, takže likvidita se dál utahuje. Čtvrteční CPI (očekávání 3,7 %) může jestřábí tón ještě přiostřit a výrazná asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Index strachu je v extrémním strachu (5–14) a do ETF se vrátily peníze (632 mil. $ za dva dny), což bývá doba, kdy je dobré být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a Standard Chartered právě snížil cíl na 60 000 $, takže nejdřív chráním kapitál a jen pozoruji. |
+| Analytik zpráv a politiky | HOLD | 0.5 | Pozitivní zprávy převažují: největší přítok do BTC ETF od 21. 10., návrh SEC na úschovu krypta u brokerů a pravidlo otevírající 401(k) kryptu. Rozhodující událostí příštích hodin je ale čtvrteční CPI (10. 12.) po jestřábím Fedu, proto čekám na její výsledek. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
