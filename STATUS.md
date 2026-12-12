@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-11 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-12 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 46,745 $ |
+| Cena BTC | 46,935 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-11 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Odraz nad 50 000 $ selhal a cena spadla zpět na ~47 500 $, hluboko pod 50denní (~63 000 $) i 200denní průměr (~71 700 $), denní trend bota je dolů. Proti trendu nekupuji, nejbližší opora je až kolem 45 000 $. |
-| Makro investor | SELL | 0.7 | Fed zvýšil na 4,00–4,25 % a slibuje další zvýšení v roce 2027, jádrová inflace vzrostla na 2,9 % a desetiletý výnos je kolem 4,9 %, takže likvidita se utahuje. Akcie i zlato ve čtvrtek padaly, výrazná asymetrie ve prospěch BTC chybí. |
-| Hodnotový skeptik | HOLD | 0.5 | Na trhu panuje strach (index byl začátkem prosince v extrémním strachu) a BTC je přes 60 % pod rekordem, což láká být chamtivý. Bitcoin ale nemá peněžní toky a pád pokračuje, takže chráním kapitál a nekupuji. |
-| Analytik zpráv a politiky | SELL | 0.6 | Převažují negativní zprávy: jestřábí Fed, výprodej akcií o 2–3 % a obavy z financování AI táhnou riziková aktiva dolů. Tři dny přítoků do ETF a pravidla FDIC pro stablecoiny to zatím nevyvažují, zákon o struktuře kryptotrhu v Senátu stojí. |
+| Trendový obchodník | SELL | 0.8 | Cena se drží kolem 46 700 $, od začátku prosince je zhruba o 22 % níž a denní trend bota je stále dolů, hluboko pod 200denním průměrem. Posledních 24 hodin jde jen o boční pohyb bez potvrzeného obratu, proti trendu nekupuji. |
+| Makro investor | SELL | 0.7 | Fed zvýšil sazby na 4,00–4,25 % a naznačuje další zvyšování, dolar posiluje (DXY ~105,6) a desetiletý výnos je kolem 4,9 %, takže likvidita se utahuje. Výrazná asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Index strachu je na extrémních hodnotách (5 dne 9. 12.) a přes 27 dní v řadě v extrémním strachu, což by mohla být příležitost být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a pád zatím pokračuje, proto chráním kapitál a nekupuji. |
+| Analytik zpráv a politiky | SELL | 0.6 | Titulkům dominuje jestřábí Fed, výprodej akcií kvůli obavám z AI a obavy z kvantového ohrožení kryptografie; ETF toky jsou smíšené a 10. 12. skončily mírným odlivem. Zákon CLARITY v Senátu stojí a pozitivní kroky SEC/CFTC jsou až výhledem na rok 2027. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
