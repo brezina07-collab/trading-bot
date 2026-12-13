@@ -1,60 +1,60 @@
 {
-  "created_utc": "2026-12-12T23:47:14Z",
-  "souhrn": "Bitcoin se drží kolem 48 000 $ po odrazu z víkendového dna u ~40 800 $ (5.–6. 12.), za posledních 24 h přidal zhruba 2 %, ale je asi 62 % pod rekordem z října 2025 a hluboko pod 200denním průměrem (~72 500 $). Fed 9. 12. zvýšil sazby o 0,25 bodu a naznačil další zvýšení v roce 2027, trh dává ~77% šanci na další zvýšení v lednu; listopadová inflace vyšla smíšeně. Spotové BTC ETF měly 10. a 11. 12. dva dny odlivů (celkem ~238 mil. $). Obavy z ohrožení šifrování polevily po společném prohlášení Anthropicu a OpenAI, zákon CLARITY v Senátu dál stojí a SEC/CFTC chystají pravidla až na rok 2027. Sentiment zůstává v pásmu extrémního strachu.",
+  "created_utc": "2026-12-13T23:47:31Z",
+  "souhrn": "Bitcoin se drží kolem 47 800 $ (dle deníku bota −0,4 % za 24 h, +4,4 % za 7 dní) po odrazu z prosincového dna ~41 700 $ a neúspěšném pokusu nad 51 000 $; týden 11. 12. skončil poblíž rekordní 10. červené týdenní svíčky. Sentiment zůstává v extrémním strachu (Fear & Greed 5 k 11. 12.). Fed 9. 12. zvýšil sazby na 4,00–4,25 % a dot plot naznačuje další zvyšování v roce 2027; listopadová inflace 3,7 % meziročně (jádro 2,9 %) splnila odhady a nechává lednové zvýšení ve hře. Spotové BTC ETF mají v prosinci čistý odliv ~805 mil. $ s odlivy 10.–11. 12.; v regulaci SEC/CFTC posouvají pravidla na 2027 a FDIC dokončila pravidla pro stablecoiny (GENIUS), účinná od 18. 1. 2027.",
   "zdroje": [
     {
-      "titulek": "Bitcoin Reclaims $48K as Altcoins Face Mixed Weekend Action (Bitkub, 12. 12.)",
-      "url": "https://www.bitkub.com/en/blog/bitcoin-reclaims-48k-as-altcoins-face-mixed-weekend-action-9UbcfOEVqDXRbyhNYrFciC"
+      "titulek": "Fed signals two more hikes ahead of CPI (investingLive, 10. 12. 2026)",
+      "url": "https://investinglive.com/technical-analysis/morning-kickstart-fed-signals-two-more-hikes-as-ai-funding-strains-hit-futures-ahead-of-cpi/"
     },
     {
-      "titulek": "Fidelity FBTC Leads $197.2M Bitcoin ETF Outflow on December 11",
-      "url": "https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/"
-    },
-    {
-      "titulek": "US CPI preview: the 3 numbers that could decide a January Fed hike",
+      "titulek": "US CPI preview: January Fed hike (investingLive, 10. 12. 2026)",
       "url": "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/"
     },
     {
-      "titulek": "Bitcoin Rebounds Above $48,000 as Volumes Fall and Derivatives Stay Defensive",
-      "url": "https://www.coinarticle.com/article/bitcoin-rebounds-48000-volumes-fall-derivatives-defensive"
+      "titulek": "Bitcoin gets little macro relief as inflation keeps January rate hike in play (Crypto Briefing, 10. 12. 2026)",
+      "url": "https://cryptobriefing.com/inflation-effect-on-bitcoin/"
     },
     {
-      "titulek": "Bitcoin climbs back above $48,000 as Anthropic, OpenAI ease encryption fears",
-      "url": "https://stockanalysis.com/news/bitcoin-rebounds-48000-ai-labs-fears/"
+      "titulek": "Bitcoin ETF Flows – December 2026 (TFTC / SoSoValue)",
+      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
     },
     {
-      "titulek": "Lummis Says Stalled CLARITY Act Can Still Guide SEC and CFTC Crypto Rules",
-      "url": "https://coinalertnews.com/news/2026/12/10/lummis-clarity-act-regulators-guide"
+      "titulek": "Bitcoin rebound faces bearish trend as extreme fear hits 5 (Cryptonomist/CoinStats, 11. 12. 2026)",
+      "url": "https://coinstats.app/news/a301190929e6e7a3df7c5e7e5401636ce1d087d0f412ff249a00d08ac16e4e1f_Bitcoin-rebound-faces-bearish-trend-as-extreme-fear-hits-5/"
     },
     {
-      "titulek": "Crypto Fear & Greed Index drops to 5, extending its extreme fear streak",
-      "url": "https://cryptobriefing.com/crypto-fear-greed-index-extreme-fear-5/"
+      "titulek": "Bitcoin ends Fed-hike week near record 10th red candle (COINOTAG, 11. 12. 2026)",
+      "url": "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle"
+    },
+    {
+      "titulek": "SEC and CFTC advance crypto rules for 2027 (Crypto Briefing, 11. 12. 2026)",
+      "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
     }
   ],
   "votes": [
     {
       "agent": "Trendový obchodník",
       "signal": "SELL",
-      "jistota": 0.75,
-      "duvod": "Cena kolem 48 000 $ je stále hluboko pod 200denním průměrem (~72 500 $) i pod 50denním (~65 000 $) a denní trend bota je dolů. Odraz z 40 800 $ zatím nepřekonal odpor 50 000 $, proti trendu nekupuji."
+      "jistota": 0.8,
+      "duvod": "Cena ~47 800 $ je hluboko pod denními EMA50 (~63 100 $) i EMA200 (~70 400 $) a odraz z 41 700 $ se zastavil pod 51 000 $ s blížící se 10. červenou týdenní svíčkou. Trend je dolů, proti němu nekupuji."
     },
     {
       "agent": "Makro investor",
       "signal": "SELL",
-      "jistota": 0.65,
-      "duvod": "Fed 9. 12. zvýšil sazby a naznačil další zvyšování, trh čeká se ~77% pravděpodobností další krok v lednu, takže likvidita se dál utahuje. Asymetrie ve prospěch BTC zatím chybí."
+      "jistota": 0.7,
+      "duvod": "Fed 9. 12. zvýšil na 4,00–4,25 % a dot plot ukazuje další dvě zvýšení do konce 2027; inflace 3,7 % nedává důvod k obratu a lednový krok zůstává ve hře. Likvidita se utahuje a výnosy dluhopisů jsou vysoko, asymetrie pro BTC chybí."
     },
     {
       "agent": "Hodnotový skeptik",
       "signal": "HOLD",
       "jistota": 0.5,
-      "duvod": "Sentiment je už týdny v extrémním strachu a RSI bylo na rekordně přeprodaných hodnotách, což láká být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a pád nemá potvrzené dno, takže chráním kapitál."
+      "duvod": "Index strachu na hodnotě 5 je extrémní a láká být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a dno není potvrzené, proto raději chráním kapitál a nekupuji."
     },
     {
       "agent": "Analytik zpráv a politiky",
       "signal": "SELL",
       "jistota": 0.5,
-      "duvod": "Spotové BTC ETF mají dva dny odlivů (~238 mil. $ za 10.–11. 12.) a zákon CLARITY v Senátu stojí, pravidla SEC/CFTC jsou až výhledem na 2027. Pozitivní je, že obavy z prolomení šifrování po prohlášení AI laboratoří polevily."
+      "duvod": "Spotové BTC ETF jsou v prosinci v čistém odlivu ~805 mil. $ a po třídenním přítoku se 10.–11. 12. vrátily odlivy; regulační jasnost od SEC/CFTC přijde až v roce 2027. Pozitivem jsou pravidla FDIC pro stablecoiny účinná od 18. 1. 2027, ta ale cenou v příštích dnech spíš nepohnou."
     }
   ]
 }
