@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-13 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-14 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 47,811 $ |
+| Cena BTC | 47,569 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-13 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Cena kolem 48 000 $ je stále hluboko pod 200denním průměrem (~72 500 $) i pod 50denním (~65 000 $) a denní trend bota je dolů. Odraz z 40 800 $ zatím nepřekonal odpor 50 000 $, proti trendu nekupuji. |
-| Makro investor | SELL | 0.7 | Fed 9. 12. zvýšil sazby a naznačil další zvyšování, trh čeká se ~77% pravděpodobností další krok v lednu, takže likvidita se dál utahuje. Asymetrie ve prospěch BTC zatím chybí. |
-| Hodnotový skeptik | HOLD | 0.5 | Sentiment je už týdny v extrémním strachu a RSI bylo na rekordně přeprodaných hodnotách, což láká být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a pád nemá potvrzené dno, takže chráním kapitál. |
-| Analytik zpráv a politiky | SELL | 0.5 | Spotové BTC ETF mají dva dny odlivů (~238 mil. $ za 10.–11. 12.) a zákon CLARITY v Senátu stojí, pravidla SEC/CFTC jsou až výhledem na 2027. Pozitivní je, že obavy z prolomení šifrování po prohlášení AI laboratoří polevily. |
+| Trendový obchodník | SELL | 0.8 | Cena ~47 800 $ je hluboko pod denními EMA50 (~63 100 $) i EMA200 (~70 400 $) a odraz z 41 700 $ se zastavil pod 51 000 $ s blížící se 10. červenou týdenní svíčkou. Trend je dolů, proti němu nekupuji. |
+| Makro investor | SELL | 0.7 | Fed 9. 12. zvýšil na 4,00–4,25 % a dot plot ukazuje další dvě zvýšení do konce 2027; inflace 3,7 % nedává důvod k obratu a lednový krok zůstává ve hře. Likvidita se utahuje a výnosy dluhopisů jsou vysoko, asymetrie pro BTC chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Index strachu na hodnotě 5 je extrémní a láká být chamtivý, když se ostatní bojí. Bitcoin ale nemá peněžní toky a dno není potvrzené, proto raději chráním kapitál a nekupuji. |
+| Analytik zpráv a politiky | SELL | 0.5 | Spotové BTC ETF jsou v prosinci v čistém odlivu ~805 mil. $ a po třídenním přítoku se 10.–11. 12. vrátily odlivy; regulační jasnost od SEC/CFTC přijde až v roce 2027. Pozitivem jsou pravidla FDIC pro stablecoiny účinná od 18. 1. 2027, ta ale cenou v příštích dnech spíš nepohnou. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
