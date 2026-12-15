@@ -1,17 +1,56 @@
-{"created_utc": "2026-12-14T23:46:40Z",
- "souhrn": "Bitcoin 14. 12. znovu oslabil zhruba o 3–4 % na 45–46 tis. $ a vzdal se většiny zisku z prvního rostoucího týdne po devíti poklesových; klíčovou hranicí zůstává maximum z 9. 12. těsně nad 51 000 $. Index strachu a chamtivosti je na 6 (extrémní strach) už několik týdnů v řadě. Fed 9. 12. zvýšil sazby na 4,00–4,25 %, listopadová inflace CPI je 3,7 %, dolarový index se drží u 21měsíčního maxima a trh přisuzuje lednovému zvýšení vysokou pravděpodobnost. Spotové BTC ETF měly týden 7.–11. 12. v plusu (~571 mil. $), ale poslední dva dny v odlivu a za prosinec celkem −805 mil. $. V regulaci není nic zásadního nového: zákon CLARITY stojí a SEC/CFTC postupují vlastními pravidly; tento týden přijdou americká PPI, maloobchodní tržby a rozhodnutí ECB, BoE a BoJ.",
- "zdroje": [
-  {"titulek": "CoinDesk: Bitcoin slips to $46,000 as promising session for stocks turns ugly (14. 12. 2026)", "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"},
-  {"titulek": "The Daily Coins: Crypto market today, 14 Dec 2026", "url": "https://thedailycoins.io/2026/12/crypto-market-today-2026-12-14/"},
-  {"titulek": "TFTC: Bitcoin ETF Flows December 2026", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"},
-  {"titulek": "TMGM: US Dollar Index tests 21-month high as CPI bolsters Fed outlook (10. 12. 2026)", "url": "https://www.tmgm.com/en/analysis/market-news/article/us-dollar-index-tests-21-month-high-as-cpi-bolsters-fed-outlook-202612101703"},
-  {"titulek": "The Leaf's Daily: Weekly Six-Market Macro Watchlist (13. 12. 2026)", "url": "https://theleafsdaily.substack.com/p/weekly-six-market-macro-watchlist-8b0"},
-  {"titulek": "Kelman PLLC: This Week in Crypto Law (13. 12. 2026)", "url": "https://kelman.law/this-week-crypto-law-december-13-2026/"},
-  {"titulek": "The Crypto Times: Hyperliquid Policy Group Asks CFTC to Allow Onchain Trading Venues (14. 12. 2026)", "url": "https://cryptotimes.io/2026/12/14/hyperliquid-policy-group-asks-cftc-to-allow-onchain-trading-venues"}
- ],
- "votes": [
-  {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.8, "duvod": "Cena spadla za den o 3–4 % na ~45 300 $ a odraz se zastavil hluboko pod maximem z 9. 12. nad 51 000 $; denní trend je dolů a cena je pod 200denním průměrem. Proti takovému trendu nekupuji."},
-  {"agent": "Makro investor", "signal": "SELL", "jistota": 0.7, "duvod": "Fed 9. 12. zvýšil na 4,00–4,25 %, dot plot čeká další utahování v roce 2027 a trh dává lednovému zvýšení vysokou šanci, zatímco dolar je u 21měsíčního maxima. Likvidita se utahuje a asymetrie pro BTC chybí."},
-  {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.5, "duvod": "Index strachu na 6 a týdny extrémního strachu jsou situace, kdy bývá rozumné být chamtivý. Bitcoin ale nemá peněžní toky a dno potvrzené není, proto chráním kapitál a nekupuji."},
-  {"agent": "Analytik zpráv a politiky", "signal": "SELL", "jistota": 0.5, "duvod": "BTC ETF mají za prosinec čistý odliv ~805 mil. $ a 10.–11. 12. se vrátily odlivy, regulace v USA stojí na mrtvém bodě kolem zákona CLARITY. Tento týden přinese PPI, maloobchodní tržby a rozhodnutí ECB/BoE/BoJ, která mohou posílit dolar a tlačit na riziková aktiva."}
- ]}
+{
+  "created_utc": "2026-12-15T23:46:49Z",
+  "souhrn": "Bitcoin se 15. 12. propadl až na 43 655 $ (nejníž za devět dní) a odrazil se zpět ke ~45 700 $; za 24 h je asi −2 až −3 % a zhruba 10 % pod maximem z 9. 12. (51 023 $). Index strachu a chamtivosti je na 5, tedy v extrémním strachu už několik týdnů. Listopadové PPI ukázalo jádrovou inflaci +0,4 % m/m (očekávání 0,2 %), takže trh přisuzuje lednovému zvýšení sazeb Fedu ~80–85 % a dolar (DXY ~106) je u ročního maxima. Spot BTC ETF mají tři dny po sobě odlivy (14. 12. −289 mil. $), zákon CLARITY v Kongresu stojí a SEC/CFTC posouvají pravidla na rok 2027. Dnes vychází maloobchodní tržby USA, ve čtvrtek rozhoduje ECB a v pátek BoJ.",
+  "zdroje": [
+    {
+      "titulek": "The Block: Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting (15. 12. 2026)",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+    },
+    {
+      "titulek": "FinanceFeeds: Bitcoin Price $45,800: BTC Rebounds From $43,655 Low (15. 12. 2026)",
+      "url": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+    },
+    {
+      "titulek": "Startup Fortune: Hot core PPI keeps a January Fed hike firmly in play as retail sales loom (15. 12. 2026)",
+      "url": "https://startupfortune.com/hot-core-ppi-keeps-a-january-fed-hike-firmly-in-play-as-retail-sales-loom"
+    },
+    {
+      "titulek": "Daily Crypto News 15. 12. 2026 – BTC 45 671 $, CFTC a obchodování 24/7",
+      "url": "https://newstodayworld.org/breaking-news/2026/12/15/daily-crypto-news-december-15-2026/"
+    },
+    {
+      "titulek": "SEC and CFTC advance crypto rules for 2027 after Congress stalls on market structure",
+      "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027/"
+    },
+    {
+      "titulek": "OCC opens stablecoin license window ahead of GENIUS Act (14. 12. 2026)",
+      "url": "https://theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+    }
+  ],
+  "votes": [
+    {
+      "agent": "Trendový obchodník",
+      "signal": "SELL",
+      "jistota": 0.75,
+      "duvod": "Cena 15. 12. udělala nové devítidenní minimum 43 655 $ a drží se ~10 % pod maximem z 9. 12., denní trend zůstává dolů. Odraz ke 45–46 tis. $ zatím trend nemění, proti němu nekupuji."
+    },
+    {
+      "agent": "Makro investor",
+      "signal": "SELL",
+      "jistota": 0.7,
+      "duvod": "Jádrové PPI +0,4 % m/m dvojnásobně překonalo odhad a pravděpodobnost lednového zvýšení sazeb Fedu stoupla na ~85 %, dolar je u ročního maxima. Likvidita se utahuje a pro BTC tu chybí příznivá asymetrie."
+    },
+    {
+      "agent": "Hodnotový skeptik",
+      "signal": "HOLD",
+      "jistota": 0.5,
+      "duvod": "Index strachu na 5 a týdny extrémního strachu jsou chvíle, kdy se vyplácí být chamtivý, ale bitcoin nemá peněžní toky a dno potvrzené není (minimum 5. 12. bylo ~40 900 $). Kapitál chráním a nekupuji."
+    },
+    {
+      "agent": "Analytik zpráv a politiky",
+      "signal": "SELL",
+      "jistota": 0.55,
+      "duvod": "Spot BTC ETF mají tři dny odlivů (14. 12. −289 mil. $), likvidace přes 700 mil. $ za den a výprodej technologických akcií táhne krypto dolů; CLARITY Act stojí. Dnešní maloobchodní tržby a čtvrteční ECB mohou dál posílit dolar, pozitivní katalyzátor (jednání CFTC o obchodování 24/7) je spíš dlouhodobý."
+    }
+  ]
+}
