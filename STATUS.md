@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-17 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-18 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 45,671 $ |
+| Cena BTC | 44,770 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-17 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.8 | Cena 16. 12. prorazila prosincové minimum až ke ~42 500 $, za týden ztrácí ~12,6 % a vůči maximu z října 2025 je zhruba o 65 % níž, denní trend je jasně dolů. Večerní odraz k ~43 850 $ trend nemění, proti němu nekupuji. |
-| Makro investor | SELL | 0.7 | Fed zvýšil sazby na 4,00–4,25 %, trh čeká s ~80% pravděpodobností další zvýšení v lednu a dolar je u ~21měsíčního maxima, k tomu tento týden zpřísňují i další centrální banky. Likvidita se utahuje a příznivá asymetrie pro BTC tu není. |
-| Hodnotový skeptik | HOLD | 0.5 | Index strachu na 6 je přesně chvíle, kdy ostatní panikaří, ale bitcoin nemá peněžní toky a cena pořád dělá nová minima, takže dno potvrzené není. Raději nepřijdu o peníze a nekupuji, prodávat do paniky ale také nebudu. |
-| Analytik zpráv a politiky | SELL | 0.7 | Spot BTC ETF mají čtyři dny odlivů (~778 mil. $, v prosinci ~1,34 mld. $) a likvidace dlouhých pozic táhnou trh dolů; CLARITY Act stojí a v čele výboru pro CFTC bude od roku 2027 kryptoskeptický Sherrod Brown. Dnešní rozhodnutí ECB, BoE a zítra BoJ mohou dál posílit volatilitu, pozitivní katalyzátor |
+| Trendový obchodník | SELL | 0.7 | Odraz z ~42 450 $ na ~45 600 $ je jen korekce v sestupném trendu: za týden je cena stále ~5,6 % níž, ~64 % pod maximem a denní trend zůstává dolů. Dokud cena neprorazí odpor kolem 46 000–48 000 $, proti trendu nekupuji. |
+| Makro investor | SELL | 0.7 | Fed zvýšil na 4,00–4,25 %, ECB zvýšila potřetí letos na 2,75 %, BoJ dnes nejspíš zvedne na 1,5 % a americký 10letý výnos je ~4,95 % – likvidita se globálně utahuje. Asymetrie ve prospěch BTC tu zatím není, i když dolar včera mírně oslabil. |
+| Hodnotový skeptik | HOLD | 0.5 | Index strachu na 8 znamená, že se ostatní bojí, což bývá lepší chvíle než euforie, ale bitcoin nemá peněžní toky a dno zatím potvrzené není. Nekupuji do padajícího trhu, ale ani neprodávám do paniky. |
+| Analytik zpráv a politiky | SELL | 0.6 | Spotové BTC ETF mají pět dní odlivů (~1,06 mld. $), zákon CLARITY v Senátu stojí a dnešní zvýšení sazeb BoJ může přes carry trade přinést další volatilitu. Krátkodobý odraz táhly hlavně likvidace shortů, ne nová pozitivní zpráva. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
