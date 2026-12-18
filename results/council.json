@@ -1,38 +1,26 @@
 {
-  "created_utc": "2026-12-17T23:47:10Z",
-  "souhrn": "Bitcoin se 17. 12. odrazil od středečního minima ~42 450 $ k ~45 600 $ (+3,6 % za 24 h), za 7 dní je ale stále ~5,6 % níž a zhruba 64 % pod říjnovým maximem z roku 2025; index strachu a chamtivosti je na 8 (extrémní strach). Centrální banky dál utahují: Fed 9. 12. zvýšil sazby na 4,00–4,25 %, ECB 17. 12. zvedla depozitní sazbu na 2,75 %, Bank of England držela 4,00 % a Bank of Japan má dnes (18. 12.) podle trhu s 97% pravděpodobností zvýšit na 1,5 %. Americké spotové BTC ETF měly pět dní odlivů za ~1,06 mld. $ (16. 12. −281,6 mil. $). V regulaci zákon CLARITY v Senátu stojí, SEC a CFTC proto urychlují vlastní pravidla; CertiK hlásí za rok 2026 rekordních 9,6 mld. $ ztrát z hacků, hlavně kvůli krádeži na Binance.",
+  "created_utc": "2026-12-18T23:46:42Z",
+  "souhrn": "Bitcoin se drží kolem 45 700 $, za 24 h prakticky beze změny (+0,1 %) po divoké seanci s minimem 43 849 $ a likvidacemi přes 503 mil. $; odpor je u 46 000 $, podpora u 44 000 $. Sentiment zůstává v extrémním strachu. Bank of Japan zvýšila sazbu na 1,5 % (nejvýš od roku 1995) a signalizuje další zvyšování, Fed drží 4,00–4,25 %, takže se globální likvidita dál utahuje. Spotové BTC ETF měly 18. 12. čistý odliv 161 mil. $, přítok měl jen IBIT od BlackRocku. CryptoQuant upozorňuje, že průměrné náklady těžby (~62 900 $/BTC) jsou výrazně nad tržní cenou.",
   "zdroje": [
     {
-      "titulek": "Invezz: Bitcoin rebounds to highest level since Tuesday despite ETF outflows (17. 12. 2026)",
-      "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+      "titulek": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million (Bitcoin.com, 18. 12. 2026)",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
     },
     {
-      "titulek": "CryptoTicker: Bitcoin climbs back above $45,500 (17. 12. 2026)",
-      "url": "https://cryptoticker.io/en/bitcoin-rally-crypto-news-45500-dollars/"
+      "titulek": "Bitcoin reclaims $46,000 and Ethereum $1,475 as $100 million in shorts liquidated (Crypto Briefing, 17. 12. 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-46000-ethereum-1475-short-liquidations/"
     },
     {
-      "titulek": "FinanceFeeds: Bitcoin ETF outflows reach $1.06B in five straight sessions (17. 12. 2026)",
-      "url": "https://financefeeds.com/crypto-etfs-record-291-million-in-outflows-as-bitcoin-funds-lose-over-1-billion-in-five-sessions/"
+      "titulek": "Bitcoin Spot ETFs See $161M Net Outflow on Dec 18, BlackRock's IBIT the Only Net Inflow (KuCoin/PANews)",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-161m-net-outflow-on-dec-18-blackrock-s-ibit-the-only-net-inflow"
     },
     {
-      "titulek": "FinScans: USD/JPY slips to 161.50 as markets price 97% chance of BoJ hike (17. 12. 2026)",
-      "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16150-as-markets-price-97-chance-of-boj"
+      "titulek": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening (Babypips, 18. 12. 2026)",
+      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
     },
     {
-      "titulek": "Crypto News Flash: Bitcoin's next bull run could wait until 2028 as ECB hikes (17. 12. 2026)",
-      "url": "https://www.crypto-news-flash.com/bitcoin-bull-run-wait-until-2028/"
-    },
-    {
-      "titulek": "Bitcoin Sistemi: December 17, 2026 Bitcoin and crypto news – daily highlights",
-      "url": "https://en.bitcoinsistemi.com/live/live-december-17-2026-bitcoin-and-crypto-news-daily-highlights/"
-    },
-    {
-      "titulek": "Crypto Briefing: Crypto hack losses hit record $9.6B in 2026 as Binance heist dominates (15. 12. 2026)",
-      "url": "https://cryptobriefing.com/crypto-hack-losses-hit-record-96b-in-2026-as-binance-heist-dominates-certik/"
-    },
-    {
-      "titulek": "Crypto Briefing: SEC and CFTC advance crypto rules for 2027 after Congress stalls (11. 12. 2026)",
-      "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027/"
+      "titulek": "Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up (StockAnalysis, 18. 12. 2026)",
+      "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
     }
   ],
   "votes": [
@@ -40,25 +28,25 @@
       "agent": "Trendový obchodník",
       "signal": "SELL",
       "jistota": 0.7,
-      "duvod": "Odraz z ~42 450 $ na ~45 600 $ je jen korekce v sestupném trendu: za týden je cena stále ~5,6 % níž, ~64 % pod maximem a denní trend zůstává dolů. Dokud cena neprorazí odpor kolem 46 000–48 000 $, proti trendu nekupuji."
+      "duvod": "Cena se za 24 h nepohnula (+0,1 %) a znovu se zastavila pod odporem 46 000 $, denní trend zůstává dolů. Dokud odpor neprorazí a neudrží se nad ním, proti trendu nekupuji."
     },
     {
       "agent": "Makro investor",
       "signal": "SELL",
       "jistota": 0.65,
-      "duvod": "Fed zvýšil na 4,00–4,25 %, ECB zvýšila potřetí letos na 2,75 %, BoJ dnes nejspíš zvedne na 1,5 % a americký 10letý výnos je ~4,95 % – likvidita se globálně utahuje. Asymetrie ve prospěch BTC tu zatím není, i když dolar včera mírně oslabil."
+      "duvod": "BoJ zvedla sazbu na 1,5 % a slibuje další zvyšování, Fed drží 4,00–4,25 % – globální likvidita se utahuje a hrozí odvíjení jenového carry trade. Asymetrie ve prospěch BTC zatím chybí."
     },
     {
       "agent": "Hodnotový skeptik",
       "signal": "HOLD",
       "jistota": 0.5,
-      "duvod": "Index strachu na 8 znamená, že se ostatní bojí, což bývá lepší chvíle než euforie, ale bitcoin nemá peněžní toky a dno zatím potvrzené není. Nekupuji do padajícího trhu, ale ani neprodávám do paniky."
+      "duvod": "Trh je v extrémním strachu a cena je hluboko pod náklady těžařů (~62 900 $), což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a dno není potvrzené, takže nekupuji ani neprodávám do paniky."
     },
     {
       "agent": "Analytik zpráv a politiky",
       "signal": "SELL",
-      "jistota": 0.6,
-      "duvod": "Spotové BTC ETF mají pět dní odlivů (~1,06 mld. $), zákon CLARITY v Senátu stojí a dnešní zvýšení sazeb BoJ může přes carry trade přinést další volatilitu. Krátkodobý odraz táhly hlavně likvidace shortů, ne nová pozitivní zpráva."
+      "jistota": 0.55,
+      "duvod": "Spotové BTC ETF měly 18. 12. další čistý odliv 161 mil. $ a nedávný odraz táhly hlavně likvidace shortů, ne nová pozitivní zpráva. Zvýšení sazeb BoJ může přes jenový carry trade přinést další volatilitu."
     }
   ]
 }
