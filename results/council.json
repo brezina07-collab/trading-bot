@@ -1,52 +1,18 @@
 {
-  "created_utc": "2026-12-18T23:46:42Z",
-  "souhrn": "Bitcoin se drží kolem 45 700 $, za 24 h prakticky beze změny (+0,1 %) po divoké seanci s minimem 43 849 $ a likvidacemi přes 503 mil. $; odpor je u 46 000 $, podpora u 44 000 $. Sentiment zůstává v extrémním strachu. Bank of Japan zvýšila sazbu na 1,5 % (nejvýš od roku 1995) a signalizuje další zvyšování, Fed drží 4,00–4,25 %, takže se globální likvidita dál utahuje. Spotové BTC ETF měly 18. 12. čistý odliv 161 mil. $, přítok měl jen IBIT od BlackRocku. CryptoQuant upozorňuje, že průměrné náklady těžby (~62 900 $/BTC) jsou výrazně nad tržní cenou.",
+  "created_utc": "2026-12-19T23:47:13Z",
+  "souhrn": "Bitcoin se po středečním minimu 42 478 $ odrazil zhruba o 10 % a v sobotu se drží kolem 47 100 $ (za 24 h zhruba +4 až +6 %, za 7 dní stále mírně v minusu); odraz táhly hlavně likvidace shortů za zhruba 500 mil. $. Odpor je v pásmu 47 400–48 500 $, podpora kolem 46 000 $ a pak 43 800 $; dlouhodobé klouzavé průměry (200denní EMA ~69 400 $) jsou vysoko nad cenou a klesají. Spotové BTC ETF měly 18. 12. malý přítok +12,6 mil. $, který ukončil sérii odlivů, ale za týden odteklo asi 902 mil. $. Fed v prosinci zvýšil sazby na 4,00–4,25 % a dot plot naznačuje další dvě zvýšení v roce 2027; Bank of Japan zvedla sazbu na 1,5 % s účinností od 21. 12. a slibuje další růst. Sentiment zůstává v extrémním strachu (index 10–15) a 25. 12. expirují čtvrtletní opce.",
   "zdroje": [
-    {
-      "titulek": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million (Bitcoin.com, 18. 12. 2026)",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
-    },
-    {
-      "titulek": "Bitcoin reclaims $46,000 and Ethereum $1,475 as $100 million in shorts liquidated (Crypto Briefing, 17. 12. 2026)",
-      "url": "https://cryptobriefing.com/bitcoin-46000-ethereum-1475-short-liquidations/"
-    },
-    {
-      "titulek": "Bitcoin Spot ETFs See $161M Net Outflow on Dec 18, BlackRock's IBIT the Only Net Inflow (KuCoin/PANews)",
-      "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-161m-net-outflow-on-dec-18-blackrock-s-ibit-the-only-net-inflow"
-    },
-    {
-      "titulek": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening (Babypips, 18. 12. 2026)",
-      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-    },
-    {
-      "titulek": "Bank of Japan lifts rates to 31-year high of 1.5% as inflation picks up (StockAnalysis, 18. 12. 2026)",
-      "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
-    }
+    {"titulek": "Bitcoin price tops $47,000 as ETF outflow streak ends (CryptoTicker, 19. 12.)", "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"},
+    {"titulek": "Bitcoin price rebounds 10.6%: Can BTC reach $50K? (crypto.news, 19. 12.)", "url": "https://crypto.news/bitcoin-price-weekly-analysis-christmas-50000/"},
+    {"titulek": "Bitcoin Price Today: BTC Rebounds to $47,000 (Crypto Times, 19. 12.)", "url": "https://www.cryptotimes.io/2026/12/19/bitcoin-price-today-btc-rebounds-to-47000-with-5-daily-gain-after-mid-week-dip/"},
+    {"titulek": "U.S. Spot Bitcoin ETFs Post $12.6 Million Inflow (TokenPost, 19. 12.)", "url": "https://www.tokenpost.com/news/investing/78914"},
+    {"titulek": "Bitcoin Price Reclaims $47K, but VanEck Flags a $310B Weak Spot (19. 12.)", "url": "https://www.crypto-news-flash.com/bitcoin-price-vaneck-weak-spot/"},
+    {"titulek": "Crypto Markets Today: Bank of Japan lifts rates as bitcoin ETF outflows reach six days (TechBullion, 18. 12.)", "url": "https://techbullion.com/crypto-markets-today-bank-of-japan-etf-outflows-19-december-2026/"}
   ],
   "votes": [
-    {
-      "agent": "Trendový obchodník",
-      "signal": "SELL",
-      "jistota": 0.7,
-      "duvod": "Cena se za 24 h nepohnula (+0,1 %) a znovu se zastavila pod odporem 46 000 $, denní trend zůstává dolů. Dokud odpor neprorazí a neudrží se nad ním, proti trendu nekupuji."
-    },
-    {
-      "agent": "Makro investor",
-      "signal": "SELL",
-      "jistota": 0.65,
-      "duvod": "BoJ zvedla sazbu na 1,5 % a slibuje další zvyšování, Fed drží 4,00–4,25 % – globální likvidita se utahuje a hrozí odvíjení jenového carry trade. Asymetrie ve prospěch BTC zatím chybí."
-    },
-    {
-      "agent": "Hodnotový skeptik",
-      "signal": "HOLD",
-      "jistota": 0.5,
-      "duvod": "Trh je v extrémním strachu a cena je hluboko pod náklady těžařů (~62 900 $), což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a dno není potvrzené, takže nekupuji ani neprodávám do paniky."
-    },
-    {
-      "agent": "Analytik zpráv a politiky",
-      "signal": "SELL",
-      "jistota": 0.55,
-      "duvod": "Spotové BTC ETF měly 18. 12. další čistý odliv 161 mil. $ a nedávný odraz táhly hlavně likvidace shortů, ne nová pozitivní zpráva. Zvýšení sazeb BoJ může přes jenový carry trade přinést další volatilitu."
-    }
+    {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.6, "duvod": "Odraz o ~10 % od minima 42 478 $ je zatím jen protipohyb v klesajícím trendu: cena je hluboko pod 200denním průměrem a narazila na odpor 47 400–48 500 $. Kupovat budu až po udržení nad tímto pásmem, dřív ne."},
+    {"agent": "Makro investor", "signal": "SELL", "jistota": 0.65, "duvod": "Fed zvýšil sazby na 4,00–4,25 % a dot plot ukazuje další dvě zvýšení v roce 2027, BoJ od 21. 12. zvedá sazbu na 1,5 % a slibuje pokračování – likvidita se utahuje. Výrazná asymetrie ve prospěch BTC zatím chybí."},
+    {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.5, "duvod": "Index strachu je v extrémním strachu (10–15) a cena padla o zhruba 30 % za měsíc, což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a VanEck upozorňuje na nevyřešené kvantové riziko, takže čekám."},
+    {"agent": "Analytik zpráv a politiky", "signal": "HOLD", "jistota": 0.45, "duvod": "Přítok do ETF +12,6 mil. $ ukončil sérii odlivů, ale je zanedbatelný proti ~902 mil. $ odlivu za týden a odraz táhly likvidace shortů. Rozhodne vývoj ETF toků v pondělí a expirace opcí 25. 12., které mohou přinést volatilitu oběma směry."}
   ]
 }
