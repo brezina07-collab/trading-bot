@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-19 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-20 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 47,132 $ |
+| Cena BTC | 47,044 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-19 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.7 | Cena se za 24 h nepohnula (+0,1 %) a znovu se zastavila pod odporem 46 000 $, denní trend zůstává dolů. Dokud odpor neprorazí a neudrží se nad ním, proti trendu nekupuji. |
-| Makro investor | SELL | 0.7 | BoJ zvedla sazbu na 1,5 % a slibuje další zvyšování, Fed drží 4,00–4,25 % – globální likvidita se utahuje a hrozí odvíjení jenového carry trade. Asymetrie ve prospěch BTC zatím chybí. |
-| Hodnotový skeptik | HOLD | 0.5 | Trh je v extrémním strachu a cena je hluboko pod náklady těžařů (~62 900 $), což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a dno není potvrzené, takže nekupuji ani neprodávám do paniky. |
-| Analytik zpráv a politiky | SELL | 0.6 | Spotové BTC ETF měly 18. 12. další čistý odliv 161 mil. $ a nedávný odraz táhly hlavně likvidace shortů, ne nová pozitivní zpráva. Zvýšení sazeb BoJ může přes jenový carry trade přinést další volatilitu. |
+| Trendový obchodník | SELL | 0.6 | Odraz o ~10 % od minima 42 478 $ je zatím jen protipohyb v klesajícím trendu: cena je hluboko pod 200denním průměrem a narazila na odpor 47 400–48 500 $. Kupovat budu až po udržení nad tímto pásmem, dřív ne. |
+| Makro investor | SELL | 0.7 | Fed zvýšil sazby na 4,00–4,25 % a dot plot ukazuje další dvě zvýšení v roce 2027, BoJ od 21. 12. zvedá sazbu na 1,5 % a slibuje pokračování – likvidita se utahuje. Výrazná asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Index strachu je v extrémním strachu (10–15) a cena padla o zhruba 30 % za měsíc, což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a VanEck upozorňuje na nevyřešené kvantové riziko, takže čekám. |
+| Analytik zpráv a politiky | HOLD | 0.5 | Přítok do ETF +12,6 mil. $ ukončil sérii odlivů, ale je zanedbatelný proti ~902 mil. $ odlivu za týden a odraz táhly likvidace shortů. Rozhodne vývoj ETF toků v pondělí a expirace opcí 25. 12., které mohou přinést volatilitu oběma směry. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
