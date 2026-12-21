@@ -1,18 +1,18 @@
 {
-  "created_utc": "2026-12-20T23:55:00Z",
-  "souhrn": "BTC se drží kolem 46 000 $ (bot v 23:07 UTC viděl 45 946 $), týdně zhruba −2 % a v prosinci přes −20 %; víkendový odraz k 47 437 $ od středečního minima 42 450 $ se zatím vrací. Index strachu a chamtivosti je na 13 (extrémní strach 38 dní v řadě, minulý týden i jednociferný). Spot BTC ETF měly za týden čistý odliv asi 902 mil. $, pátek +12,6 mil. $ přerušil sérii odlivů. Fed zvýšil 9. 12. sazby na 4,00–4,25 %, trh čeká s ~80% pravděpodobností další zvýšení v lednu, BoJ zvedla sazbu na 1,5 % a ECB na 2,75 %; ve středu 23. 12. vyjde PCE inflace a v pátek jsou americké trhy zavřené. V regulaci CLARITY Act stojí v Senátu, SEC a CFTC postupují vlastními pravidly a FDIC dokončila pravidla pro stablecoiny (GENIUS Act).",
+  "created_utc": "2026-12-21T23:55:00Z",
+  "souhrn": "BTC je kolem 45 000 $ (bot v 23:07 UTC viděl 45 071 $), za 24 h zhruba −1,9 % a za 7 dní −0,5 %; za měsíc je níž o víc než 30 %. Crypto Fear & Greed index je na 14, tedy stále extrémní strach. Spot BTC ETF mají v prosinci čistý odliv asi 1,7 mld. $ (data do 18. 12.) a trh čeká na listopadový PCE ve středu 23. 12.; futures oceňují asi 80% šanci na zvýšení sazeb Fedu o 25 bb 27. ledna. Regulace v USA nepřináší nový impuls, hongkongský SFC po sérii hacků nařídil brokerům zpřísnit zabezpečení výběrů.",
   "zdroje": [
-    {"titulek": "FinanceFeeds: Bitcoin Price Holds $46,461 as Fear and Greed Index Hits 13 (20. 12. 2026)", "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"},
-    {"titulek": "Sunday Guardian: Bitcoin Price Today, December 20, 2026", "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"},
-    {"titulek": "Daily Crypto News December 19, 2026", "url": "https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/"},
-    {"titulek": "Newsquawk: Week in Focus 21st–24th December 2026", "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"},
-    {"titulek": "NordFX: Forex and Crypto Forecast December 21–25, 2026", "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-21-25-2026"},
-    {"titulek": "Crypto Briefing: SEC and CFTC advance crypto rules for 2027 after Congress stalls", "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027/"}
+    {"titulek": "KuCoin: Crypto Daily Market Report – 21. 12. 2026", "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"},
+    {"titulek": "TFTC: Bitcoin ETF Flows – prosinec 2026", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"},
+    {"titulek": "Newsquawk: Week in Focus 21.–24. 12. 2026 (US PCE)", "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"},
+    {"titulek": "The Block: Hong Kong tells crypto brokers to tighten security or halt withdrawals", "url": "https://theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325"},
+    {"titulek": "Crypto Briefing: Crypto stocks hit multiyear lows as bitcoin loses post-election gains", "url": "https://cryptobriefing.com/crypto-stocks-hit-multiyear-lows-as-bitcoin-loses-post-election-gains/"},
+    {"titulek": "Fortune: Price of bitcoin 12/18/2026", "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"}
   ],
   "votes": [
-    {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.6, "duvod": "Cena 45 946 $ je hluboko pod realizovanou cenou ~51 000 $ i pod 200denním průměrem a víkendový odraz se zastavil pod odporem 47 400–48 700 $. Dokud se neudrží nad tímto pásmem, trend je dolů a BTC nedržím."},
-    {"agent": "Makro investor", "signal": "SELL", "jistota": 0.65, "duvod": "Fed je na 4,00–4,25 % a trh čeká s ~80% pravděpodobností další zvýšení v lednu, přitvrzují i BoJ (1,5 %) a ECB (2,75 %), takže globální likvidita se utahuje. Středeční PCE může situaci změnit, ale výrazná asymetrie ve prospěch BTC zatím chybí."},
-    {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.5, "duvod": "Extrémní strach trvá 38 dní (index 13) a cena je letos zhruba o 47 % níž, což je spíš prostředí pro opatrné nákupy než pro panický prodej. Bitcoin však nemá peněžní toky a nic nenutí spěchat, proto čekám."},
-    {"agent": "Analytik zpráv a politiky", "signal": "HOLD", "jistota": 0.45, "duvod": "ETF za týden ztratily ~902 mil. $ a jediný pátek s přítokem +12,6 mil. $ trend neotáčí; regulace (stojící CLARITY Act) nepřináší nový impuls. Rozhodnou ETF toky v pondělí a PCE ve středu, ve svátečně tenkém trhu hrozí výkyvy oběma směry."}
+    {"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.65, "duvod": "Cena ~45 000 $ je za měsíc o víc než 30 % níž a víkendový odraz k 46 000 $ se během pondělí vrátil, denní trend zůstává dolů. Pod 200denním průměrem BTC nedržím."},
+    {"agent": "Makro investor", "signal": "SELL", "jistota": 0.65, "duvod": "Trh oceňuje asi 80% šanci na lednové zvýšení sazeb Fedu a jádrová PCE inflace se čeká kolem 3,3 % meziročně, likvidita se tedy dál utahuje. Středeční PCE to může změnit, ale asymetrie ve prospěch BTC zatím chybí."},
+    {"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.5, "duvod": "Index strachu 14 a propad o téměř polovinu za rok ukazují, že se ostatní bojí, což je spíš prostředí pro opatrnost vůči prodeji než pro panikaření. Bitcoin ale nemá peněžní toky, takže nic nenutí kupovat a čekám."},
+    {"agent": "Analytik zpráv a politiky", "signal": "HOLD", "jistota": 0.45, "duvod": "ETF v prosinci ztratily asi 1,7 mld. $ a jediný malý přítok 18. 12. (+12,6 mil. $) trend neotáčí; regulace v USA nepřináší impuls a Hongkong řeší hacky u brokerů. Rozhodující bude PCE 23. 12. ve svátečně tenkém trhu, kde hrozí výkyvy oběma směry."}
   ]
 }
