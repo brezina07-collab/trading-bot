@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-20 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-21 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 45,946 $ |
+| Cena BTC | 46,406 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-20 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.6 | Odraz o ~10 % od minima 42 478 $ je zatím jen protipohyb v klesajícím trendu: cena je hluboko pod 200denním průměrem a narazila na odpor 47 400–48 500 $. Kupovat budu až po udržení nad tímto pásmem, dřív ne. |
-| Makro investor | SELL | 0.7 | Fed zvýšil sazby na 4,00–4,25 % a dot plot ukazuje další dvě zvýšení v roce 2027, BoJ od 21. 12. zvedá sazbu na 1,5 % a slibuje pokračování – likvidita se utahuje. Výrazná asymetrie ve prospěch BTC zatím chybí. |
-| Hodnotový skeptik | HOLD | 0.5 | Index strachu je v extrémním strachu (10–15) a cena padla o zhruba 30 % za měsíc, což bývá lepší chvíle než euforie. Bitcoin ale nemá peněžní toky a VanEck upozorňuje na nevyřešené kvantové riziko, takže čekám. |
-| Analytik zpráv a politiky | HOLD | 0.5 | Přítok do ETF +12,6 mil. $ ukončil sérii odlivů, ale je zanedbatelný proti ~902 mil. $ odlivu za týden a odraz táhly likvidace shortů. Rozhodne vývoj ETF toků v pondělí a expirace opcí 25. 12., které mohou přinést volatilitu oběma směry. |
+| Trendový obchodník | SELL | 0.6 | Cena 45 946 $ je hluboko pod realizovanou cenou ~51 000 $ i pod 200denním průměrem a víkendový odraz se zastavil pod odporem 47 400–48 700 $. Dokud se neudrží nad tímto pásmem, trend je dolů a BTC nedržím. |
+| Makro investor | SELL | 0.7 | Fed je na 4,00–4,25 % a trh čeká s ~80% pravděpodobností další zvýšení v lednu, přitvrzují i BoJ (1,5 %) a ECB (2,75 %), takže globální likvidita se utahuje. Středeční PCE může situaci změnit, ale výrazná asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Extrémní strach trvá 38 dní (index 13) a cena je letos zhruba o 47 % níž, což je spíš prostředí pro opatrné nákupy než pro panický prodej. Bitcoin však nemá peněžní toky a nic nenutí spěchat, proto čekám. |
+| Analytik zpráv a politiky | HOLD | 0.5 | ETF za týden ztratily ~902 mil. $ a jediný pátek s přítokem +12,6 mil. $ trend neotáčí; regulace (stojící CLARITY Act) nepřináší nový impuls. Rozhodnou ETF toky v pondělí a PCE ve středu, ve svátečně tenkém trhu hrozí výkyvy oběma směry. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
