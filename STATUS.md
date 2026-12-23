@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-22 23:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-23 00:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 48,701 $ |
+| Cena BTC | 47,973 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
@@ -22,10 +22,10 @@ _Aktualizováno: 2026-12-22 23:07 UTC · bot běží každou hodinu_
 ## AI rada (denní rešerše zpráv)
 | Agent | Hlas | Jistota | Důvod |
 |---|---|---|---|
-| Trendový obchodník | SELL | 0.7 | Cena ~45 000 $ je za měsíc o víc než 30 % níž a víkendový odraz k 46 000 $ se během pondělí vrátil, denní trend zůstává dolů. Pod 200denním průměrem BTC nedržím. |
-| Makro investor | SELL | 0.7 | Trh oceňuje asi 80% šanci na lednové zvýšení sazeb Fedu a jádrová PCE inflace se čeká kolem 3,3 % meziročně, likvidita se tedy dál utahuje. Středeční PCE to může změnit, ale asymetrie ve prospěch BTC zatím chybí. |
-| Hodnotový skeptik | HOLD | 0.5 | Index strachu 14 a propad o téměř polovinu za rok ukazují, že se ostatní bojí, což je spíš prostředí pro opatrnost vůči prodeji než pro panikaření. Bitcoin ale nemá peněžní toky, takže nic nenutí kupovat a čekám. |
-| Analytik zpráv a politiky | HOLD | 0.5 | ETF v prosinci ztratily asi 1,7 mld. $ a jediný malý přítok 18. 12. (+12,6 mil. $) trend neotáčí; regulace v USA nepřináší impuls a Hongkong řeší hacky u brokerů. Rozhodující bude PCE 23. 12. ve svátečně tenkém trhu, kde hrozí výkyvy oběma směry. |
+| Trendový obchodník | SELL | 0.6 | Skok o 7 % na ~48 700 $ je zatím jen jednodenní odraz, cena je za měsíc stále asi o 24 % níž a denní trend zůstává dolů. Pod 200denním průměrem BTC nedržím a počkám, jestli se odraz udrží. |
+| Makro investor | SELL | 0.7 | Fed je na 4–4,25 % a trh oceňuje asi 85% šanci na lednové zvýšení, jádrová PCE se čeká kolem 3,3–3,4 %, likvidita se tedy dál utahuje. Středeční PCE může obraz změnit, ale výrazná asymetrie ve prospěch BTC zatím chybí. |
+| Hodnotový skeptik | HOLD | 0.5 | Nálada je v extrémním strachu a cena je za rok skoro o polovinu níž, takže panický prodej nedává smysl. Bitcoin ale nemá peněžní toky a jeden prudký den nic nedokazuje, proto nekupuji a čekám. |
+| Analytik zpráv a politiky | HOLD | 0.5 | Večerní růst táhne výzkum Anthropicu o post-kvantovém zabezpečení, což uvádí hlavně jeden zdroj, zatímco ETF v prosinci ztratily asi 1,9 mld. $. PCE 23. 12. a expirace opcí za ~11,9 mld. $ 25. 12. ve svátečně tenkém trhu mohou cenou hodit oběma směry. |
 
 ## Poslední obchody (0 celkem)
 Zatím žádný obchod.
