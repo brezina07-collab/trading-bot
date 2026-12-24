@@ -1,16 +1,56 @@
-{"created_utc": "2026-12-23T23:55:00Z",
-"souhrn": "BTC se drží kolem 47 000 $, za 24 hodin skoro beze změny. Pořád je asi o 48 % níž než na začátku roku a 10 z posledních 11 týdnů skončilo ztrátou. Jádrová inflace PCE za listopad vystoupala na 3,4 % (nejvíc od října 2023), takže trh dává zhruba 85% šanci, že Fed sazby 26.–27. ledna znovu zvýší. Desetiletý výnos je nad 5 % a dolar (DXY ~106,3) je blízko 21měsíčního maxima. Spotové BTC ETF měly 22. 12. třetí den odtoků za sebou (−142 mil. $) a v prosinci zatím ztratily kolem 1,7 mld. $. Nálada zůstává v extrémním strachu (index 14 k 21. 12.). V USA zákon CLARITY stojí, Kongres od ledna ovládnou demokraté a regulátoři (SEC, FDIC) zatím posouvají pravidla sami.",
-"zdroje": [
-{"titulek": "FinanceFeeds: Bitcoin Price $45,900 – On Course for Worst Year Since 2022 (21. 12. 2026)", "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"},
-{"titulek": "KuCoin/PANews: Bitcoin Spot ETFs Record $142M Net Outflow on Dec 22", "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-142m-net-outflow-on-dec-22-third-consecutive-day-of-outflows"},
-{"titulek": "Startup Fortune: Core PCE inflation hits 3.4% in November, January hike odds climb", "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"},
-{"titulek": "Coin Alert News: Hot November PCE Lifts January Fed Hike Odds to 85%", "url": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"},
-{"titulek": "FXStreet: US Dollar Index regains ground ahead of US PCE inflation data (23. 12. 2026)", "url": "https://www.fxstreet.com/news/united-states-dollar-index-regains-ground-ahead-of-us-pce-inflation-data-202612231141"},
-{"titulek": "Cointelegraph: US regulators push crypto rules as Democrats take control", "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control"}
-],
-"votes": [
-{"agent": "Trendový obchodník", "signal": "SELL", "jistota": 0.6, "duvod": "Cena se přes den drží kolem 47 000 $, ale 10 z 11 týdnů skončilo ztrátou a denní trend je pořád dolů, daleko pod 200denním průměrem. Dokud nevznikne vyšší maximum nad ~48 000 $, BTC nedržím."},
-{"agent": "Makro investor", "signal": "SELL", "jistota": 0.7, "duvod": "Jádrová PCE 3,4 % je tříleté maximum a šance na lednové zvýšení sazeb je asi 85 %, desetiletý výnos přes 5 % a silný dolar likviditu dál utahují. Asymetrie ve prospěch BTC chybí."},
-{"agent": "Hodnotový skeptik", "signal": "HOLD", "jistota": 0.5, "duvod": "Trh je v extrémním strachu a cena je za rok skoro o polovinu níž, takže teď prodávat ve strachu nedává smysl. Bitcoin ale nemá peněžní toky a makro je proti, proto nekupuji a jen čekám."},
-{"agent": "Analytik zpráv a politiky", "signal": "HOLD", "jistota": 0.45, "duvod": "Odtoky z ETF trvají třetí den (−142 mil. $ 22. 12.) a zákon CLARITY stojí, vážný regulační šok ani velký hack ale v posledních dnech nevidím. Sváteční tenký trh a vypořádání opcí a futures kolem Vánoc mohou cenou hodit oběma směry."}
-]}
+{
+ "created_utc": "2026-12-24T23:46:37Z",
+ "souhrn": "BTC se přes Štědrý den odrazil z denního minima kolem 46 200 $ až k ~49 000 $ (týdně zhruba +5 až +6 %), ale denní trend bota je pořád dolů a sentiment zůstává v extrémním strachu (Fear & Greed 13, jeden nepotvrzený zdroj uvádí 54). Jádrová inflace PCE 3,4 % drží trh u zhruba 85% šance, že Fed 27. ledna sazby znovu zvýší; desetiletý výnos je kolem 5 % a dolar (DXY ~106,2) silný. Zápis z prosincového zasedání Fedu vyjde 30. 12. Spotové BTC ETF měly 23. 12. malý přítok +19,8 mil. $ po odtoku −77 mil. $ den předtím, od 11. 12. ale celkem odteklo asi 1,38 mld. $. Z politiky: CFTC chystá pravidla pro krypto perpetuály a ministerstvo financí vydalo finální pravidla k zákonu GENIUS; žádný nový velký hack ani regulační šok za poslední 2 dny nevidím, sváteční trh je tenký.",
+ "zdroje": [
+  {
+   "titulek": "KuCoin: Crypto Market Report Dec 24 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+  },
+  {
+   "titulek": "Bitcoin Grinds Higher as Sentiment Stays Deeply Frozen",
+   "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-grinds-higher-as-sentiment-stays-deeply-frozen-316297"
+  },
+  {
+   "titulek": "US spot Bitcoin ETFs post $19.8 million inflow after $77 million outflow",
+   "url": "https://en.coin-turk.com/us-spot-bitcoin-etfs-post-19-8-million-inflow-after-77-million-outflow/"
+  },
+  {
+   "titulek": "US Dollar Index Holds at 106.20 as Fed January Hike Odds Climb to 86.1%",
+   "url": "https://finscans.com/news/2026/12/24/us-dollar-index-holds-at-10620-as-fed-january-hike-odds"
+  },
+  {
+   "titulek": "How Will Markets Read the Fed Minutes on December 30 With January Hike Odds Near 85%?",
+   "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+  },
+  {
+   "titulek": "KuCoin insight: Fear & Greed Index on December 24",
+   "url": "https://www.kucoin.com/news/insight/BTC/6b2d691ca0d31a00078bd6d0"
+  }
+ ],
+ "votes": [
+  {
+   "agent": "Trendový obchodník",
+   "signal": "SELL",
+   "jistota": 0.55,
+   "duvod": "Odraz ze 47 100 na 49 000 $ během dne je pěkný, ale denní trend zůstává dolů a cena je pořád hluboko pod 200denním průměrem. Jeden zelený den trend neotočí, BTC zatím nedržím."
+  },
+  {
+   "agent": "Makro investor",
+   "signal": "SELL",
+   "jistota": 0.7,
+   "duvod": "Jádrová PCE 3,4 %, asi 85% šance na lednové zvýšení sazeb, desetiletý výnos kolem 5 % a DXY ~106 znamenají dál se utahující likviditu. Asymetrie ve prospěch BTC tu není."
+  },
+  {
+   "agent": "Hodnotový skeptik",
+   "signal": "HOLD",
+   "jistota": 0.5,
+   "duvod": "Trh je v extrémním strachu (index 13), takže prodávat v panice nedává smysl. Bitcoin ale nemá peněžní toky a makro je proti, proto nekupuji a čekám."
+  },
+  {
+   "agent": "Analytik zpráv a politiky",
+   "signal": "HOLD",
+   "jistota": 0.45,
+   "duvod": "ETF toky se 23. 12. otočily na malý přítok (+19,8 mil. $), ale od 11. 12. odteklo asi 1,38 mld. $; nový hack ani regulační šok nevidím. Sváteční tenký trh a zápis Fedu 30. 12. mohou cenou hodit oběma směry."
+  }
+ ]
+}
