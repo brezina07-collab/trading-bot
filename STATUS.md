@@ -1,10 +1,10 @@
 # Stav trading bota (DEMO účet)
 
-_Aktualizováno: 2026-12-26 17:07 UTC · bot běží každou hodinu_
+_Aktualizováno: 2026-12-26 18:07 UTC · bot běží každou hodinu_
 
 | | |
 |---|---|
-| Cena BTC | 49,324 $ |
+| Cena BTC | 49,351 $ |
 | Režim trhu (denní trend) | 📉 DOLŮ – čeká mimo trh |
 | Poslední rozhodnutí | **WAIT** – Denní trend je dolů, čekám mimo trh |
 | Pozice | 0.000000 BTC (0 $) |
