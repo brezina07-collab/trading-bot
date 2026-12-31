@@ -783,3 +783,4 @@ cas_utc,broker,cena,rezim,rsi,skore_rady,akce,duvod,provedeno,ucet_usd,btc
 2026-12-31T00:07:42+00:00,alpaca,49949.24,0,70.8,0.0,WAIT,"Denní trend je dolů, čekám mimo trh",—,98740.73,0.0
 2026-12-31T01:07:05+00:00,alpaca,50989.25,0,78.2,0.0,WAIT,"Denní trend je dolů, čekám mimo trh",—,98740.73,0.0
 2026-12-31T02:07:05+00:00,alpaca,50801.47,0,74.5,0.0,WAIT,"Denní trend je dolů, čekám mimo trh",—,98740.73,0.0
+2026-12-31T03:07:05+00:00,alpaca,50962.39,0,75.6,0.0,WAIT,"Denní trend je dolů, čekám mimo trh",—,98740.73,0.0
